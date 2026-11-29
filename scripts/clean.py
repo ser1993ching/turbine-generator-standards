@@ -35,6 +35,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import re
 import shutil
 import sys
@@ -175,6 +176,72 @@ SENTENCE_DROP = [
 # MinerU 在图片 alt 文字为空时会输出 "](images/xxx.jpg)"（丢失！[] 前缀），需修复
 BROKEN_IMG = re.compile(r"^\]\((images/[^)]+)\)\s*$", re.M)
 TABLE_STYLE = re.compile(r'(<table)\s+style="[^"]*"')
+
+# --------------------------------------------------------------------------- #
+# 章节级删除：整节去掉（前言 / 规范性引用文件 / 参考文献）
+# 这三类是“查标准”时不需要的导航信息，已于 YAML 里保留代替关系/采用关系。
+# 若要保留某一类，把它从下面的列表里注掉即可。
+# --------------------------------------------------------------------------- #
+DROP_SECTIONS = [
+    (re.compile(r"^#{1,4}\s*(?:前\s*言|Foreword|AVANT-PROPOS|PR[ÉE]AMBULE)\s*$", re.I), "前言"),
+    (re.compile(r"^#{1,4}\s*(?:\d+(?:\.\d+)*\.?\s*)?"
+                r"(?:规范性引用文件|引用标准|引用文件|Normative references?"
+                r"|R[ée]f[ée]rences normatives)\s*$", re.I), "规范性引用文件"),
+    (re.compile(r"^#{1,4}\s*(?:\d+(?:\.\d+)*\.?\s*)?"
+                r"(?:参考文献|Bibliography|Bibliographie|References)\s*$", re.I), "参考文献"),
+]
+
+# 修复无法渲染的公式编号：`\tag{……(1}` / `\tag{\( \cdots\cdots(4) \}` → `\tag{1}`
+BROKEN_TAG = re.compile(r"\\tag\{([^{}]*)\}?")
+
+
+def fix_math_tags(text: str, audit: list[str]) -> tuple[str, int]:
+    """把残缺的 tag 标记收干净。
+
+    MinerU 会把公式编号误识别成「tag + 一串点线 + 括号编号」，中间还夹着残缺的
+    行内公式定界符；这类内容会让 KaTeX / MathJax 报错，并把后面的正文当公式吞掉。
+    正常编号（tag 1、tag A.1）一概不动。
+    """
+    n = 0
+
+    def repl(m: re.Match) -> str:
+        nonlocal n
+        body = m.group(1)
+        if not re.search(r"\\\(|……|\\cdots|\\\.\.\.|\\\\", body):
+            return m.group(0)
+        num = re.search(r"(\d+)", body)
+        n += 1
+        return f"\\tag{{{num.group(1)}}}" if num else ""
+
+    out = BROKEN_TAG.sub(repl, text)
+    if n:
+        audit.append(f"[公式] 修复残缺 \\tag 编号 {n} 处")
+    return out, n
+
+
+def drop_sections(lines: list[str], audit: list[str]) -> list[str]:
+    """按标题层级整节删除（前言 / 规范性引用文件 / 参考文献）。"""
+    out: list[str] = []
+    i, n = 0, len(lines)
+    while i < n:
+        line = lines[i]
+        hit = next((why for pat, why in DROP_SECTIONS if pat.match(line.strip())), None)
+        if hit is None:
+            out.append(line)
+            i += 1
+            continue
+        level = len(line) - len(line.lstrip("#"))
+        j = i + 1
+        while j < n:
+            s = lines[j].strip()
+            if s.startswith("#"):
+                lv = len(s) - len(s.lstrip("#"))
+                if lv <= level:
+                    break
+            j += 1
+        audit.append(f"[整节删除:{hit}] {line.strip()}（共 {j - i} 行）")
+        i = j
+    return out
 
 
 def _fullmatch(line: str) -> tuple[str, str] | None:
@@ -392,6 +459,9 @@ def clean_document(entry: dict, text: str) -> tuple[str, dict, list[str]]:
     # 3) 删目次
     body_lines = strip_toc(body_lines, audit)
 
+    # 3.5) 整节删除前言 / 规范性引用文件 / 参考文献
+    body_lines = drop_sections(body_lines, audit)
+
     # 4) 逐行套话过滤（表格内部的行不动，避免破坏表格）
     out: list[str] = []
     in_table = False
@@ -428,14 +498,17 @@ def clean_document(entry: dict, text: str) -> tuple[str, dict, list[str]]:
         out.append(stripped if stripped.strip() else line)
 
     # 5) 正文首标题与文档标题重复 → 删除
-    title = entry["title"]
+    #    条件：出现在第一个带编号条款（如「## 1 范围」）之前，且文字与标题一致。
+    #    这一层挡的是「封面标题 / 前言之后重复出现的标准名称」。
+    title_norm = re.sub(r"\s+", "", entry["title"])
     cleaned: list[str] = []
-    dropped_dup_title = False
+    seen_clause = False
     for line in out:
         s = line.strip()
-        if (not dropped_dup_title and re.fullmatch(r"#{1,3}\s*" + re.escape(title) + r"\s*", s)) \
-                and cleaned and any(c.strip().startswith("#") for c in cleaned):
-            dropped_dup_title = True
+        if NUMBERED_HEADING.match(s):
+            seen_clause = True
+        m = re.fullmatch(r"#{1,4}\s*(.+?)\s*", s)
+        if (not seen_clause and m and re.sub(r"\s+", "", m.group(1)) == title_norm):
             audit.append(f"[重复] - {s}")
             continue
         cleaned.append(line)
@@ -467,13 +540,16 @@ def clean_document(entry: dict, text: str) -> tuple[str, dict, list[str]]:
     if n_broken:
         audit.append(f"[图片] 修复缺失方括号的图片引用 {n_broken} 处")
 
+    # 6.6) 修复残缺的 	ag 公式编号（`	ag{......(1}` → `	ag{1}`）
+    joined, _ = fix_math_tags(joined, audit)
+
     # 7) 收敛空行
     joined = re.sub(r"\n{3,}", "\n\n", joined).strip() + "\n"
 
     # 8) 组装：YAML front-matter + 主标题 + 正文
     lines_out = ["---"]
     lines_out.append(f"标准号: {meta.get('标准号', entry['id'])}")
-    lines_out.append(f"标准名称: {title}")
+    lines_out.append(f"标准名称: {entry['title']}")
     if meta.get("英文名称"):
         lines_out.append(f"英文名称: {meta['英文名称']}")
     lines_out.append(f"分类: {CATEGORIES[entry['cat']]}")
@@ -494,26 +570,91 @@ def clean_document(entry: dict, text: str) -> tuple[str, dict, list[str]]:
     lines_out.append(f"原始文件: {entry['file']}")
     lines_out.append("---")
     lines_out.append("")
-    lines_out.append(f"# {meta.get('标准号', entry['id'])} {title}")
+    lines_out.append(f"# {meta.get('标准号', entry['id'])} {entry['title']}")
     lines_out.append("")
     lines_out.append(joined)
 
     return "\n".join(lines_out), meta, audit
 
 
-def rewrite_images(text: str, img_id: str) -> tuple[str, int]:
-    """把 images/xxx.jpg 改写成 images/<id>/xxx.jpg（避免不同标准间重名覆盖）。
+IMG_MAX_WIDTH = 760   # 正文图片显示宽度上限（px）；原图更窄则保持原始宽度
 
-    注意：必须保留 `![alt]` 前缀（group 1），否则图片在 Markdown 里就变成普通链接文本了。
+# 两种图片写法都要处理：Markdown `![alt](images/x.jpg)` 与表格里的 `<img src="images/x.jpg"/>`
+MD_IMG = re.compile(r"!\[([^\]]*)\]\((images/[^)]+)\)")
+HTML_IMG = re.compile(r"<img\b([^>]*?)src=\"(images/[^\"]+)\"([^>]*?)/?>", re.I)
+
+
+def _img_width(path: Path) -> int | None:
+    """读图片像素宽；读不到就返回 None（调用方回退到纯 Markdown 语法）。"""
+    try:
+        from PIL import Image
+        with Image.open(path) as im:
+            return im.size[0]
+    except Exception:
+        return None
+
+
+def rewrite_images(text: str, img_id: str, img_index: dict | None = None) -> tuple[str, int]:
+    """把图片引用改写成「带宽度限制的 HTML <img>」。
+
+    为什么要用 HTML：Markdown 的 `![]()` 没有宽度语法，GitHub 上会按原图像素显示，
+    1200px 宽的扫描图在正文里撑得很大。`<img width="...">` 在 GitHub / Gitee /
+    Typora / VSCode 都能生效（`<style>` 注入在 GitHub 会被过滤，靠不住）。
+    表格单元格里的图片 MinerU 本来就输出成 `<img>`，这里同样补上宽度。
+
+    同时把 `images/xxx.jpg` 改写成 `images/<标准id>/xxx.jpg`，避免不同标准同名覆盖。
     """
+    n = 0
+
+    def build(name: str, alt_text: str) -> str:
+        nonlocal n
+        n += 1
+        new_path = f"images/{img_id}/{name}"
+        width = None
+        if img_index and name in img_index:
+            width = _img_width(img_index[name])
+        extra = f' alt="{alt_text}"' if alt_text else ""
+        if width is None:
+            return f'<img src="{new_path}"{extra} />'
+        return f'<img src="{new_path}"{extra} width="{min(width, IMG_MAX_WIDTH)}" />'
+
+    def md_repl(m: re.Match) -> str:
+        return build(Path(m.group(2)).name, m.group(1))
+
+    def html_repl(m: re.Match) -> str:
+        return build(Path(m.group(2)).name, "")
+
+    text = MD_IMG.sub(md_repl, text)
+    text, _ = HTML_IMG.subn(html_repl, text)
+    return text, n
+
+
+TABLE_FIX_JSON = PROJECT_DIR / "scripts" / "table_fixes.json"
+
+
+def apply_table_fixes(doc_id: str, text: str, audit: list[str]) -> tuple[str, int]:
+    """应用 scripts/table_fixes.json 里的表格补丁（用 sha1 定位，不依赖位置）。"""
+    if not TABLE_FIX_JSON.exists():
+        return text, 0
+    import hashlib
+
+    fixes = json.loads(TABLE_FIX_JSON.read_text(encoding="utf-8")).get(doc_id) or []
+    if not fixes:
+        return text, 0
+    by_sha = {f["sha1"]: f for f in fixes}
     n = 0
 
     def repl(m: re.Match) -> str:
         nonlocal n
+        sha = hashlib.sha1(m.group(0).encode("utf-8")).hexdigest()[:16]
+        f = by_sha.get(sha)
+        if not f:
+            return m.group(0)
         n += 1
-        return f"{m.group(1)}(images/{img_id}/{Path(m.group(2)).name})"
+        audit.append(f"[表格] 替换损坏表（{f.get('why', '')}，表{f.get('num') or '?'}）")
+        return f["new"]
 
-    return IMG_REF.sub(repl, text), n
+    return re.sub(r"<table.*?</table>", repl, text, flags=re.S), n
 
 
 def main(argv: list[str]) -> int:
@@ -543,17 +684,26 @@ def main(argv: list[str]) -> int:
 
         text = src_md.read_text(encoding="utf-8")
         cleaned, meta, audit = clean_document(e, text)
-        cleaned, n_img = rewrite_images(cleaned, e["id"])
-        audit.append(f"[图片] 改写引用 {n_img} 处 → images/{e['id']}/")
+        # 图片：先建立「文件名 → 实际路径」索引（MinerU 把图放在 images/part_0001/ 下）
+        src_img = RAW_DIR / stem / "images"
+        img_index: dict[str, Path] = {}
+        if src_img.exists():
+            for f in src_img.rglob("*"):
+                if f.is_file():
+                    img_index.setdefault(f.name, f)
+        cleaned, n_img = rewrite_images(cleaned, e["id"], img_index)
+        audit.append(f"[图片] 改写引用 {n_img} 处 → images/{e['id']}/（限宽 {IMG_MAX_WIDTH}px）")
+        # 表格：应用人工/重解析校订过的补丁表
+        cleaned, n_tbl_fixed = apply_table_fixes(e["id"], cleaned, audit)
+        if n_tbl_fixed:
+            audit.append(f"[表格] 共替换 {n_tbl_fixed} 张损坏表")
 
         out_md = OUT_DIR / f"{e['id']} {e['title']}.md".replace("/", "-")
         if not args.dry_run:
             out_md.write_text(cleaned, encoding="utf-8")
             # 图片：只复制 md 里真正引用到的（MinerU 会把页面装饰/裁图也抽出来，
             # 未引用的图会在仓库里白占几十 MB）；并展平到 images/<id>/。
-            wanted = {Path(p).name for p in re.findall(r"images/[^)]*/([^/)]+)", cleaned)}
-            wanted |= {Path(p).name for p in re.findall(r"images/([^/)]+)", cleaned)}
-            src_img = RAW_DIR / stem / "images"
+            wanted = {Path(p).name for p in re.findall(r"images/[^)\"]+", cleaned)}
             dst_img = IMG_DIR / e["id"]
             copied = 0
             if dst_img.exists():
@@ -576,7 +726,7 @@ def main(argv: list[str]) -> int:
         chars = len(cleaned)
         if heads < 3:
             problems.append((e["id"], f"标题数仅 {heads}，可能解析失败"))
-        if chars < 3000:
+        if chars < 1500:
             problems.append((e["id"], f"正文字符数仅 {chars}，疑似内容缺失"))
 
         print(f"  {'○' if args.dry_run else '✓'} {e['id']:<22} "

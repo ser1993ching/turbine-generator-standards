@@ -66,76 +66,6 @@ Because of the dangerous currents, voltages, and forces encountered, adequate sa
 
 this guide recommends special safety precautions applicable to the particular tests described. Knowledgeable and experienced personnel should perform all tests.
 
-## 2. Normative references
-
-The following referenced documents are indispensable for the application of this document (i.e., they must be understood and used, so each referenced document is cited in text and its relationship to this document is explained). For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments or corrigenda) applies.
-
-ASME PTC 18, Hydraulic Turbines and Pump-Turbines.<sup>2</sup>
-
-IEC 60034-14, Mechanical vibrations of certain machines with shaft heights 56 mm and higher— Measurement, evaluation and limits of vibration severity.
-
-IEEE Std C50.13<sup>™</sup>, IEEE Standard for Cylindrical-Rotor 50 Hz and 60 Hz Synchronous Generators Rated 10 MVA and Above. <sup>4,</sup> <sup>5</sup>
-
-IEEE Std 4<sup>™</sup>, IEEE Standard Techniques for High-Voltage Testing.
-
-IEEE Std 43<sup>™</sup>, IEEE Recommended Practice for Testing Insulation Resistance of Rotating Machinery.
-
-IEEE Std 56<sup>™</sup>, IEEE Guide for Insulation Maintenance of Large Alternating-Current Rotating Machinery (10 000 VA and Larger).
-
-IEEE Std 62.2<sup>™</sup>, IEEE Guide for Diagnostic Field Testing of Electric Power Apparatus—Electrical Machinery.
-
-IEEE Std 67<sup>™</sup>, IEEE Guide for Operation and Maintenance of Turbine Generators.
-
-IEEE Std 85<sup>™</sup>-1973 (Reaff 1980) (withdrawn), Test Procedure for Airborne Sound Measurements on Rotating Electric Machinery.
-
-IEEE Std 86<sup>™</sup>-1987 (withdrawn), IEEE Recommended Practice: Definitions of Basic Per-Unit Quantities for AC Rotating Machines.
-
-IEEE Std 95<sup>™</sup>, IEEE Recommended Practice for Insulation Testing of Large AC Electric Machinery (2300 V and Above) With High Direct Voltage.
-
-IEEE Std 112<sup>™</sup>, IEEE Standard Test Procedure for Polyphase Induction Motors and Generators.
-
-IEEE Std 118<sup>™</sup>-1978 (withdrawn), IEEE Standard Test Code for Resistance Measurement.
-
-IEEE Std 119<sup>™</sup>-1974 (withdrawn), IEEE Recommended Practice for General Principles of Temperature Measurement as Applied to Electrical Apparatus.
-
-IEEE Std 120<sup>™</sup>, IEEE Master Test Code for Electrical Measurements in Power Circuits.
-
-IEEE Std 433<sup>™</sup>-1974 (withdrawn), IEEE Recommended Practice for Insulation Testing of Large AC Rotating Machinery with High Voltage at Very Low Frequency.
-
-IEEE Std 492<sup>™</sup>, IEEE Guide for Operation and Maintenance of Hydro-Generators.
-
-IEEE Std 519<sup>™</sup>, IEEE Recommended Practices and Requirements for Harmonic Control in Electrical Power Systems.
-
-IEEE Std 1095<sup>™</sup>, IEEE Guide for Installation of Vertical Generators and Generator/Motors for Hydroelectric Applications.
-
-IEEE Std 1110<sup>™</sup>, IEEE Guide for Synchronous Generator Modeling Practices in Stability Analyses.
-
-IEEE Std 1434<sup>™</sup>, IEEE Guide to the Measurement of Partial Discharges in Rotating Machines.
-
-ISO 3744, Determination of sound power levels of noise sources using sound pressure.
-
-ISO 10816-1, Mechanical vibration — Evaluation of machine vibration by measurements on non-rotating parts — Part 1: General guidelines.
-
-ISO 10816-2, Mechanical vibration — Evaluation of machine vibration by measurements on non-rotating parts — Part 2: Land-based steam turbine and generators in excess of 50 MW with normal operating speeds of 1500 r/min, 1800 r/min, 3000 r/min and 3600 r/min.
-
-ISO 10816-4, Mechanical vibration — Evaluation of machine vibration by measurements on non-rotating parts — Part 4: Gas turbine driven sets excluding aircraft derivatives.
-
-ISO 10816-5, Mechanical vibration — Evaluation of machine vibration by measurements on non-rotating parts — Part 5: Machine sets in hydraulic power generating and pumping plants.
-
-ISO 4871, Declaration and verification of noise emission values of machinery and equipment.
-
-ISO 7919-1, Mechanical vibration of non-reciprocating machines — Measurement on rotating shafts and evaluation criteria — Part 1: General Guidelines.
-
-ISO 7919-2, Mechanical vibration of non-reciprocating machines — Measurement on rotating shafts and evaluation criteria — Part 2: Land-based steam turbine and generators in excess of 50 MW with normal operating speeds of 1500 r/min, and 3600 r/min.
-
-ISO 7919-4, Mechanical vibration of non-reciprocating machines — Measurement on rotating shafts and evaluation criteria — Part 4: Gas turbine sets.
-
-ISO 7919-5, Mechanical vibration of non-reciprocating machines — Measurement on rotating shafts and evaluation criteria — Part 5: Machine sets in hydraulic power generating and pumping plants.
-
-ISO 9614, Determination of sound power levels of noise sources using sound intensity.
-
-NEMA MG1, Motors and Generators.<sup>7</sup>
-
 # IEEE Std 115-2009 IEEE Guide for Test Procedures for Synchronous Machines Part I—Acceptance and Performance Testing
 
 ## 3. Miscellaneous tests
@@ -408,14 +338,14 @@ Phase sequence is determined by running the machine as a generator in the direct
 
 Figure 1 is a diagram of one type of phase-sequence indicator that consists of windings placed on a laminated iron core, with a steel bar mounted in the center. The terminals of the machine under test, whether three-phase or two-phase, should be connected to the corresponding terminals of the indicator. The indicator shown in Figure 1 will operate clockwise if the phase sequence is 1, 2, 3, and counter-clockwise if the phase sequence is 1, 3, 2.
 
-![](images/IEEE 115-2009/227d1b2e46ec34511d694a7cdb56dfe835a70761a365ec09e19b24d6aa912674.jpg)  
+<img src="images/IEEE 115-2009/227d1b2e46ec34511d694a7cdb56dfe835a70761a365ec09e19b24d6aa912674.jpg" width="515" />  
 Figure 1—Phase-sequence instrument
 
 A type of phase-sequence indicator without moving parts is also available for three-phase machines and is shown schematically in Figure 2. The indicator makes use of a small capacitor and two neon lamps connected in Y across the three-phase circuit to be tested. For phase sequence 1, 2, 3, the lamp connected to terminal 1 will glow. For phase sequence 1, 3, 2, the lamp connected to terminal 3 will glow. To check the indicator, the switch shown in Figure 2 should be closed. If operating correctly, both lamps will glow with equal intensity.
 
 When it is necessary to connect a phase-sequence indicator to the machine terminals through voltage transformers, extreme care should be exercised in observing the conventions for polarity markings of the voltage transformers. (See 4.8.1 in IEEE Std C57.13.)
 
-![](images/IEEE 115-2009/d06f8ee5d33f6e018f99841922bdb016832d34b710ca0635309a1d15caccd1ba.jpg)  
+<img src="images/IEEE 115-2009/d06f8ee5d33f6e018f99841922bdb016832d34b710ca0635309a1d15caccd1ba.jpg" width="760" />  
 Figure 2—Neon-lamp phase-sequence indicator
 
 ## 3.7.3 Method 2. Indication of differential voltage
@@ -424,7 +354,7 @@ A convenient check of the phase sequence of a synchronous generator compared to 
 
 Four voltage transformers are connected as shown in Figure 3 for three-phase machines. Great care is necessary to maintain the correct polarity of the transformer connections. The asterisks show the corresponding terminals of the primary and secondary windings. This connection effectively places indicating lamps across open disconnecting switches between the generator and the system. The generator should be brought up to speed and excitation applied corresponding to normal voltage. When it is near synchronous speed, lamps connected to the voltage transformer secondaries will brighten or dim simultaneously if the generator has the same phase sequence as the system, whereas they will brighten or dim one after the other if the phase sequences are opposite.
 
-![](images/IEEE 115-2009/abaa50ffb18e412d47030ed1f23e70b0d610fac717ea06422016dec71221938e.jpg)  
+<img src="images/IEEE 115-2009/abaa50ffb18e412d47030ed1f23e70b0d610fac717ea06422016dec71221938e.jpg" width="760" />  
 Figure 3—Connection diagram for comparing phase sequence of a generator with that of a system by indicating voltage across an open disconnect switch
 
 ## 3.7.4 Method 3. Direction of rotation for machines that can be started on a power source
@@ -553,7 +483,7 @@ $$
 
 For the definition of deviation and distortion factor, see The IEEE Standards Dictionary [B29]. The waveform of the test voltage is recorded by using a waveform recorder adjusted to produce a wide deflection and operated at high speed so that the time interval of one-half cycle may be subdivided into a series of equal intervals. To permit adequate analysis, the maximum amplitude of the wave from zero should be at least 3.2 cm, and the distance for one-half cycle at least 4 cm. Figure 4 shows the trace of an exaggerated wave to be analyzed, in rectangular coordinates. Also, the equivalent sine wave has been plotted on the same figure, and it is located so that the maximum deviation of the wave to be analyzed from the sine wave is a minimum. The amplitude of the equivalent sine wave may be determined by the method described below. Plots of the wave in polar coordinates may also be used (also see IEEE Std 519).
 
-![](images/IEEE 115-2009/3dfbf2d4a90946c52e2e38085647826a15a371c6a1774002bfaf23b7d50d6549.jpg)  
+<img src="images/IEEE 115-2009/3dfbf2d4a90946c52e2e38085647826a15a371c6a1774002bfaf23b7d50d6549.jpg" width="760" />  
 Figure 4—Plot of wave for deviation factor
 
 To obtain the amplitude of the equivalent sine wave, the time interval of one-half cycle of the wave to be analyzed is divided into N (at least 18) equal intervals, beginning at a point where the trace of the wave crosses the axis of abscissas, and a vertical line is erected at the end of each interval, crossing the trace. If the value of the instantaneous voltage, $E _ { j } ,$ is measured at each of the $N$ points of intersection with the wave trace, the zero-to-peak amplitude of the equivalent sine wave, $E _ { O M } ,$ is given by Equation (3-6).
@@ -574,7 +504,7 @@ To adjust the equivalent sine wave so that the deviation between the wave being 
 
 The traditional waveform analysis done by using an oscilloscope, a wave analyzer, and instrument meters requiring manual calculations and operations can be replaced by computer-controlled data acquisition systems for fast, accurate, and automatic data reduction and analysis. To illustrate this method, Figure 5 shows a block diagram of a computer-controlled data acquisition system used for waveform analysis.
 
-![](images/IEEE 115-2009/3f529de092dea3ad02d571c5240665fb29ca9009be315c343fd8c53e485e0259.jpg)  
+<img src="images/IEEE 115-2009/3f529de092dea3ad02d571c5240665fb29ca9009be315c343fd8c53e485e0259.jpg" width="748" />  
 Figure 5—Block diagram of instrumentation used in waveform analysis
 
 The line-to-line or line-to-neutral analog voltage waveforms can be conveniently recorded at site or in the factory at the secondaries of the voltage transformers in a data recorder for off-line processing and data reduction.
@@ -967,7 +897,7 @@ The machines should be allowed to run for several minutes at each voltage point 
 
 The results must be corrected for speed and may be plotted as in Figure 6. The voltage of a single phase (line-to-line) or the average of the voltages of the phases at each value of excitation may be used.
 
-![](images/IEEE 115-2009/d60ffe69586a1d8939dc52d2cdb52dfd4fb8eb2dc32597f256d998423bb349bc.jpg)  
+<img src="images/IEEE 115-2009/d60ffe69586a1d8939dc52d2cdb52dfd4fb8eb2dc32597f256d998423bb349bc.jpg" width="468" />  
 Figure 6—Saturation curves
 
 On hydraulic units, it is possible to have the unit run at a lower speed to obtain high field-current excitation without exceeding the absolute terminal voltage limit. Once corrected for speed, this produces a high opencircuit saturation curve end point. Flux levels must be respected when using this approach.
@@ -984,7 +914,7 @@ The friction and windage loss is obtained as the power input to the machine unde
 
 The core loss at each value of armature voltage is determined by subtracting the friction and windage loss from the total power input to the machine under test. The core loss may be plotted as in Figure 7 as a function of voltage.
 
-![](images/IEEE 115-2009/7d032abcba3583e4ab70a62c3704511baabe8e7ae649baaf74b16ccf1b0732d9.jpg)  
+<img src="images/IEEE 115-2009/7d032abcba3583e4ab70a62c3704511baabe8e7ae649baaf74b16ccf1b0732d9.jpg" width="760" />  
 Figure 7—Core loss curve (power loss versus armature voltage)
 
 It is recognized that the core loss described above includes circulating current losses in the stator winding, eddy current losses in the stator core support structure and frame, and rotor surface losses caused by slot passing frequency harmonics in the air-gap flux. These losses may become non-negligible at voltages above 105% of rated voltage, leading to a tip-up in the loss curve as shown in Figure 7.
@@ -1009,12 +939,12 @@ Short-circuit loss includes the stray-load loss plus the armature $I ^ { 2 } R _
 
 The stray-load loss may be plotted as in Figure 8.
 
-![](images/IEEE 115-2009/d5f2d9e231e0256c3ea24175a8beaa20aa57e8f26afdbf0f9815234cb1a735ef.jpg)  
+<img src="images/IEEE 115-2009/d5f2d9e231e0256c3ea24175a8beaa20aa57e8f26afdbf0f9815234cb1a735ef.jpg" width="760" />  
 Figure 8—Short-circuit loss and stray-load loss curves
 
 Friction and windage loss should be measured before and after the runs described in 4.2.7 as well as in this subclause. This approach provides a check on the friction and windage loss throughout each run. If there is not over 5% difference between the two readings of friction and windage loss, the average value should be used as the value during each run. When the difference is between 5% and 10%, the change in friction and windage should be prorated uniformly from the beginning to the end of the run. A run should be repeated if the corresponding difference in friction and windage loss is over 10%. An alternative method is to measure the power loss and the coolant temperature of the machine (see 6.6) for each run and to plot the friction and windage losses as in Figure 9. The friction and windage losses for the runs described in 4.2.7 and above in this subclause are then associated with the coolant temperature measured during each run. In some machines, a 10% difference in windage and friction loss may be experienced with a variation in coolant temperature of as little as $4 \ { } ^ { \circ } \mathrm { C }$
 
-![](images/IEEE 115-2009/4165fddd9a864091b4ed528f563e2d7584fd1775d88e3177a18e2428289d69b3.jpg)  
+<img src="images/IEEE 115-2009/4165fddd9a864091b4ed528f563e2d7584fd1775d88e3177a18e2428289d69b3.jpg" width="760" />  
 Figure 9—Plot of windage losses against temperature
 
 ## 4.2.10 Zero-power-factor saturation curve
@@ -1067,10 +997,10 @@ The one to be used for any particular test will depend on test conditions. While
 
 The connections that are used for reading power input depend on the connections of the machine. If the neutral of the test machine is brought out and is connected to the system during the test, the three-wattmeter connection as in Figure 10 should be used. If the neutral of the test machine is brought out, but not connected to the system during the test, either the three-wattmeter connection, Figure 10, or the two-wattmeter connection for measuring three-phase power, Figure 11, may be used. The three-wattmeter method affords a simpler and more nearly correct calculation of corrections of ratio and phase-angle errors of the instrument transformers and for scale corrections of the wattmeters or registration errors of the watthour meters if such corrections are required. If the neutral of the test machine is not available, it is necessary to use the two-wattmeter method, Figure 11, or three identical wattmeters connected in wye for measuring three-phase power. One point of each secondary circuit should always be connected to a common ground as shown in Figure 10 and Figure 11. A polyphase wattmeter may also be used.
 
-![](images/IEEE 115-2009/200c1fed9c3ab75bb9c5c557b6460353f8ff1af20a99fba177da68d86fd2c6b1.jpg)  
+<img src="images/IEEE 115-2009/200c1fed9c3ab75bb9c5c557b6460353f8ff1af20a99fba177da68d86fd2c6b1.jpg" width="760" />  
 Figure 10—Connection diagram—Three-wattmeter method of measuring power
 
-![](images/IEEE 115-2009/b5f86cc436d324b0bdf934a7a8e2aa07542568b0052716a21ab05cbc526ec739.jpg)  
+<img src="images/IEEE 115-2009/b5f86cc436d324b0bdf934a7a8e2aa07542568b0052716a21ab05cbc526ec739.jpg" width="760" />  
 Figure 11—Connection diagram—Two-wattmeter method of measuring power
 
 ## 4.3.4.2 Method 1. Wattmeters
@@ -1105,10 +1035,10 @@ Open-circuit core loss at each point is equal to the power input less the fricti
 
 In general, it will be impossible to use less than 30% voltage without the machine under test dropping out of synchronism. Loss data from a typical test are shown in Figure 12. If the data could be taken to zero voltage, the intercept at the bottom would be the friction and windage loss. In order to find this intercept, a curve, as shown in Figure 13, is plotted with the voltage squared as ordinate and power input as abscissa. For low values of saturation, the core loss varies approximately as the square of the voltage. Therefore, the lower part of the curve of voltage squared against power loss is a straight line that can be extended to give the intercept on the horizontal axis.
 
-![](images/IEEE 115-2009/31bc34564a86a1cd4241d287708de49fb641af7f876565d1957cb11541d07479.jpg)  
+<img src="images/IEEE 115-2009/31bc34564a86a1cd4241d287708de49fb641af7f876565d1957cb11541d07479.jpg" width="557" />  
 Figure 12—Open-circuit saturation and core loss curves by electric-input method
 
-![](images/IEEE 115-2009/285098e54a1101618891cbb360e18ad01dfb46ee8b6fc9520cad3865cb109e55.jpg)  
+<img src="images/IEEE 115-2009/285098e54a1101618891cbb360e18ad01dfb46ee8b6fc9520cad3865cb109e55.jpg" width="534" />  
 Figure 13—Construction curves for extrapolating loss curves from electric-input method
 
 ## 4.3.8 Open-circuit saturation curve
@@ -1123,7 +1053,7 @@ The machine is operated as a synchronous motor at a fixed voltage, preferably ab
 
 Figure 14 shows data from a typical test using the electric-input method. The curve of total loss is composed of friction and windage, core, and short-circuit losses. This may be extrapolated (dotted line) to zero current by first plotting separately the total loss against the square of the armature current and extrapolating this separate curve to zero current as shown in Figure 13. The total loss at zero current is the sum of core loss plus friction and windage loss. By subtracting this sum from the total loss at any armature current, the short-circuit loss for that armature current is obtained. The short-circuit loss is the sum of the $I ^ { 2 } R _ { a }$ and stray-load losses. The stray-load loss is then determined by subtracting the armature $I ^ { 2 } R _ { a }$ loss calculated for the temperature of the winding during the test.
 
-![](images/IEEE 115-2009/450ea0bebb454c748d8184531a603294e2d1730cf3889d5c9096a224b01ca8e0.jpg)  
+<img src="images/IEEE 115-2009/450ea0bebb454c748d8184531a603294e2d1730cf3889d5c9096a224b01ca8e0.jpg" width="504" />  
 Figure 14—Curves from electric-input method
 
 ## 4.3.11 Short-circuit saturation curve
@@ -1224,7 +1154,7 @@ b) Speed recorder. An appropriate instrument is used to record speed versus time
 
 A series of speed-time curves should be plotted from the test data. Figure 15 shows typical retardation curves. For each curve, the loss at any speed may be calculated by means of Equation (4-2).
 
-![](images/IEEE 115-2009/dc0abbf71d0e0b89dfdd44a9edfb183957b0b7acb7a9862079232dcd08f1ea81.jpg)  
+<img src="images/IEEE 115-2009/dc0abbf71d0e0b89dfdd44a9edfb183957b0b7acb7a9862079232dcd08f1ea81.jpg" width="442" />  
 Figure 15—Typical retardation curves
 
 The loss may be determined from several points on the speed-time curve and the slope of a tangent at each point using Equation (4-2). The values of loss may then be plotted versus speed, and a smooth curve drawn through these points. The loss at rated speed is then read directly from this curve.
@@ -1255,7 +1185,7 @@ $J$ is the moment of inertia of rotating parts, in kilogram square meters
 
 This method is a refinement of method 1, in which a more accurate speed determination is obtained. If the machine under test has a direct-connected exciter, it may be used to provide the speed indication. If there is no direct-connected exciter, a small dc generator should be set up and coupled or belted to the generator shaft. Coupling is preferable as it avoids the uncertainty of belt slip. If a belt must be used, checks described later should be used to make sure that no errors are occurring from belt slip. The dc machine should be excited from a constant-voltage battery (No. 1). Suitable wiring connections should be made so that the voltage of the dc generator will be opposed to the voltage of a second battery (No. 2). (See Figure 16 for a typical diagram of connections.)
 
-![](images/IEEE 115-2009/46490497059cd580ea8e3bd49be7ccc91d338fb1afdde234079b927d45522706.jpg)  
+<img src="images/IEEE 115-2009/46490497059cd580ea8e3bd49be7ccc91d338fb1afdde234079b927d45522706.jpg" width="515" />  
 Figure 16—Speed measurement by dc generator
 
 Battery No. 1 should have an output voltage about 1/10 or less of the rated voltage of the field circuit of the dc generator so the $I ^ { 2 } R$ loss in the separately excited field will not materially change the temperature and, therefore, the resistance thereof.
@@ -1580,7 +1510,7 @@ Through point $^ { a , }$ line ab is drawn parallel to the air-gap line. The int
 
 If the zero-power-factor saturation curve for a current substantially different from rated current is used, an approximate value of $X _ { P }$ may likewise be found by dividing the voltage bc in per unit by the value of the armature current (in per unit of rated current) for which the curve is drawn.
 
-![](images/IEEE 115-2009/2c04db8b139847f1b739689b6e5625272fc20bc2f6e4e957e15967a905257730.jpg)  
+<img src="images/IEEE 115-2009/2c04db8b139847f1b739689b6e5625272fc20bc2f6e4e957e15967a905257730.jpg" width="760" />  
 Figure 17—Determination of Potier reactance voltage
 
 ## 5.2.2.2 Method 2. Normal machine operation
@@ -1621,7 +1551,7 @@ NOTE 1—Strictly speaking, the $I _ { a } X _ { p }$ term in the figure should 
 
 NOTE 2—For overexcited conditions in a generator, the armature current, $I _ { a } ,$ lags the terminal voltage, $E _ { a } ,$ in phase, and the power-factor angle, φ, is negative. The opposite is true for an overexcited synchronous motor $( \phi$ is positive), and $I _ { a }$ leads the terminal voltage, $E _ { a } ,$ in phase. Refer to Figure 18. The convention for positive angle in these phasor diagrams is that phase rotation is counterclockwise.
 
-![](images/IEEE 115-2009/63eebf88103b19e466ef08958649c0867769cf3f1d022bc03742121ea85d3917.jpg)  
+<img src="images/IEEE 115-2009/63eebf88103b19e466ef08958649c0867769cf3f1d022bc03742121ea85d3917.jpg" width="740" />  
 Figure 18—Calculation of magnitude of $E _ { p } - E _ { a }$
 
 Theoretically, the leakage and Potier reactances should be the same value. However, because of saturation phenomena, they often differ. Annex C provides some background information on the accuracy of using leakage or Potier reactance in the computation of the saturation component of the excitation field current at any load condition.
@@ -1670,10 +1600,10 @@ $I _ { F G }$ is the 1.0 p.u. field amperes corresponding to 1.0 p.u. $E _ { a }
 
 The excitation field current for specified armature voltage, current, and power factor may be computed using one of the phasor diagrams of Figure 19. The following procedures are used for salient-pole machines for generators and motors
 
-![](images/IEEE 115-2009/65629325f9f2faad65b9c78a4b6b50e9c8ab8de7ad324d529accc066cd75c132.jpg)
+<img src="images/IEEE 115-2009/65629325f9f2faad65b9c78a4b6b50e9c8ab8de7ad324d529accc066cd75c132.jpg" width="712" />
 
 a) Generator notation  
-![](images/IEEE 115-2009/8d06c4852bed3c0aca8bd6f5271afe68b3769409d40dc487f686b600bdc4924c.jpg)  
+<img src="images/IEEE 115-2009/8d06c4852bed3c0aca8bd6f5271afe68b3769409d40dc487f686b600bdc4924c.jpg" width="714" />  
 b) Motor notation  
 Figure 19—Phasor diagrams for calculation of ${ E } _ { G U }$ for salient pole machines
 
@@ -1739,7 +1669,7 @@ d) Find the incremental field current, $I _ { F S } ,$ to account for saturation
 
 e) Calculate the overall field current, which, as in 5.3.2.2, is equal total sum of $I _ { F U }$ and $I _ { F S }$ .
 
-![](images/IEEE 115-2009/8d0cf1001e4c40bb72aecbe5b085ffd714062e08abcffaa405ce8d86789f4c25.jpg)  
+<img src="images/IEEE 115-2009/8d0cf1001e4c40bb72aecbe5b085ffd714062e08abcffaa405ce8d86789f4c25.jpg" width="760" />  
 (Egu and IFu shown here are an example and for illustrative purposes)
 
 ## Figure 20—Typical open-circuit saturation curve for a 2400 kVA generator
@@ -1770,17 +1700,17 @@ $I _ { a } R _ { 1 }$ is positive for a generator and negative for a motor
 
 NOTE—The sign convention for $\phi ,$ the power-factor angle, as used in Equation (5-10) and Equation (5-11) is opposite to that used in the phasor diagram analysis of 5.3.2.2. The usage in 5.3.2.2 is common today in stability and excitation analysis of synchronous machines. This subclause, 5.3.3, has been repeated from 5.3.5 in the 1983 edition of IEEE Std 115 and is retained for the purposes of continuity. By implication, the reference phasor for determining the sign of φ is $I _ { a } ,$ the armature current.
 
-![](images/IEEE 115-2009/bf256ca2b659a46905a0f5c54b59571e711c6186adaca451ceb7447203d9465c.jpg)  
+<img src="images/IEEE 115-2009/bf256ca2b659a46905a0f5c54b59571e711c6186adaca451ceb7447203d9465c.jpg" width="715" />  
 Figure 21—Diagram for voltage back of Potier reactance for synchronous generator
 
 See the note before this figure regarding the atypical convention for the sign of $\phi ,$ the power-factor angle.
 
 The load field current for a specified armature current, power factor, and voltage may be obtained as shown in Figure 22 and Figure 23. The values should be laid out to a convenient scale with the power-factor angle to the right of the vertical for an overexcited machine or to the left of the vertical for an underexcited machine, as shown. The electrical angle between $I _ { F G }$ and $I _ { F L }$ corresponds to the power angle, δ, of the machine. This is based on the assumption that $X _ { q u } = X _ { d u }$ . Both Figure 22 and Figure 23 are shown for generator operation. The diagrams for motor operation would be mirror images of those shown in these figures and with a negative electrical angle, δ, between $I _ { F G }$ and $I _ { F L }$
 
-![](images/IEEE 115-2009/a091063052b397250894cb94d776b120254bd1a87ed47b7d089c0995e09a0332.jpg)  
+<img src="images/IEEE 115-2009/a091063052b397250894cb94d776b120254bd1a87ed47b7d089c0995e09a0332.jpg" width="695" />  
 Figure 22—Determination of load field current overexcited operation (motor or generator)
 
-![](images/IEEE 115-2009/7acd8da9540b3b218859744b1860344ca318a4b34d44ccd13f09d92f11a9d8f8.jpg)  
+<img src="images/IEEE 115-2009/7acd8da9540b3b218859744b1860344ca318a4b34d44ccd13f09d92f11a9d8f8.jpg" width="670" />  
 Figure 23—Determination of load field current underexcited operation (motor or generator)
 
 The value of $I _ { F L } ,$ the load field current, can also be determined by Equation (5-11).
@@ -1826,7 +1756,7 @@ $$
 An open-circuit saturation curve is used to determine the saturation increment function. In this case, the voltage $E _ { \ q } ^ { \prime }$ (rather than $E _ { p }$ or $E _ { l } )$ is used to calculate an increment $\Delta X _ { a d u } \times I _ { f d } .$ . This value is the difference between the value of field excitation from the air-gap line and another value from the open-circuit curve, all at a voltage $E ^ { \prime } { } _ { q } .$ (See IEEE Std 1110 for more detail.) $\Delta X _ { a d u } \times I _ { f d }$ is added to $E _ { I }$ to give a total excitation. Field excitation $E _ { I }$ in per unit is based on the nonreciprocal system.
 
 IEEE Std 115-2009 IEEE Guide for Test Procedures for Synchronous Machines Part I—Acceptance and Performance Testing  
-![](images/IEEE 115-2009/7514d03810d79bca4e2b2f0a49a2f75e0ad97ebe67bf65483be0040c76ffcce8.jpg)  
+<img src="images/IEEE 115-2009/7514d03810d79bca4e2b2f0a49a2f75e0ad97ebe67bf65483be0040c76ffcce8.jpg" width="760" />  
 Figure 24—Phasor diagram for calculating $X _ { a d u } I _ { f d } ( = E _ { I } )$
 
 In the second approach, described in IEEE Std 1110, all synchronous machine flux linkages are related to the corresponding stator and rotor currents. This relationship is based, for both direct and quadrature axes, on a knowledge of given stability model networks for each direct axis and quadrature axis. Such model networks consist of inductances and resistances (see IEEE Std 1110). Rotor and stator currents for each axis are calculated, along with appropriate flux linkages, to give the same torque equation [see Equation (5-12)] as used in the first method. Third-order models, corresponding to transient, subtransient, and sub-subtransient regimes, are easily accounted for when using this method.
@@ -1839,10 +1769,10 @@ $$
 
 Field current $i _ { f d }$ in per unit is calculated directly and is based on the reciprocal system (see Rankin [B42]). $X _ { a d s }$ equals $X _ { a d u }$ divided by the saturation factor $K _ { d } \left( X _ { d s } = X _ { a d s } + X _ { t } \right)$ . (See Figure 26.) A similar factor $K _ { q }$ may be calculated for the quadrature axis, using a quadrature-axis saturation curve (if available). See IEEE Std 1110 for more detail, including the derivation of a quadrature-axis curve from measurements of machine terminal conditions and internal angle δ.
 
-![](images/IEEE 115-2009/02f8f14080555a8953e924b2429fad26eebb85feb8cd1985aba15a3ca856bb84.jpg)  
+<img src="images/IEEE 115-2009/02f8f14080555a8953e924b2429fad26eebb85feb8cd1985aba15a3ca856bb84.jpg" width="760" />  
 Figure 25—Phasor diagram for calculating $\pmb { X _ { a d s } } \pmb { I _ { f } }$ d
 
-![](images/IEEE 115-2009/b38b577a264ff9f1c91d9bbdee8e59a4ab5a96eab096cc6940c99d0181089db0.jpg)  
+<img src="images/IEEE 115-2009/b38b577a264ff9f1c91d9bbdee8e59a4ab5a96eab096cc6940c99d0181089db0.jpg" width="760" />  
 Figure 26—Calculation of saturation functions for adjustments to Equation (5-13) and Equation (5-14)
 
 $K _ { d }$ is obtained from points on the air-gap line or open-circuit saturation curve corresponding to $E _ { l } ,$ the voltage behind $X _ { l } .$
@@ -1887,10 +1817,10 @@ b) Perform a series of tests at various voltage levels near rated and interpolat
 
 NOTE—Figure 28 shows a plot of temperature rise against field losses. Similar plots of armature and stray load losses may be performed as shown in 4.2. These plots are not part of method 1.
 
-![](images/IEEE 115-2009/3b1bff164dc1c4aa09d256549836bbf63690408b8afd8976f930f70a378963a4.jpg)  
+<img src="images/IEEE 115-2009/3b1bff164dc1c4aa09d256549836bbf63690408b8afd8976f930f70a378963a4.jpg" width="760" />  
 Figure 27—Typical plot of armature winding temperature rise versus armature current squared
 
-![](images/IEEE 115-2009/04ff0e68b45b245cc3aa0ec649e14b0df581716c86a981b16f30d866021cee97.jpg)  
+<img src="images/IEEE 115-2009/04ff0e68b45b245cc3aa0ec649e14b0df581716c86a981b16f30d866021cee97.jpg" width="760" />  
 Figure 28—Typical curve of field temperature versus field power
 
 ## 6.2.2 Method 2. Synchronous feedback
@@ -2047,7 +1977,7 @@ Suitable field discharge circuits should be used (see Figure 29). Such precautio
 
 NOTE—On-site testing of salient-pole generators by conventional loading (method 1) indicates that temperature rises are usually higher than the rises found by calculation, as in method 4. Experience using both method 1 and method 4 on hydro generators in the 50–370 MVA range shows that method 4 can give calculated temperature rises that on occasion may be as much as $7 \ { } ^ { \circ } \mathrm { C }$ lower than method 1. Method 1 is the preferred method of making these tests.
 
-![](images/IEEE 115-2009/f0946a73d8c5bd632a68741107a9254410328228e633e3fa841bf1f69c7203fd.jpg)  
+<img src="images/IEEE 115-2009/f0946a73d8c5bd632a68741107a9254410328228e633e3fa841bf1f69c7203fd.jpg" width="760" />  
 Figure 29—Field winding circuit for open-circuit and short-circuit loading (method 4)
 
 ## 6.3 Duration of test
@@ -2312,7 +2242,7 @@ When the machine does not have saturation effects, the locked-rotor current vari
 
 The armature current to be plotted is the average of all phases. The data from the tests are plotted as shown in Figure 30.
 
-![](images/IEEE 115-2009/2ea3c09d4160be75e8a8b928c156dfc6502418d7fc387afde471812e633f6418.jpg)  
+<img src="images/IEEE 115-2009/2ea3c09d4160be75e8a8b928c156dfc6502418d7fc387afde471812e633f6418.jpg" width="592" />  
 Figure 30—Torque characteristics with locked rotor
 
 ## 7.2.3 Method 1. Torque by scale and beam
@@ -2567,7 +2497,7 @@ $I _ { 2 }$ is the armature current measured at line voltage $E _ { 2 } .$ , in 
 
 For maximum accuracy of correction for voltage effects, tests at three different voltages are required. Uncorrected values of air-gap torque and armature current are plotted on log-log paper. A straight line is drawn through each set of test points. Such plots, as shown in Figure 31, provide a convenient means of extrapolation to any specified voltage up to 120% of the rated voltage. When using this method, the value of $K _ { 1 }$ is found from the slope of the line of best fit for the straight line plotted through the three torque points. The value of $K _ { 2 }$ is found from the slope of the line of best fit for the straight line plotted through the current points.
 
-![](images/IEEE 115-2009/755313c01e82b46aff501a2d27a7512f3eea394f62dacb940c8007257b186ff0.jpg)  
+<img src="images/IEEE 115-2009/755313c01e82b46aff501a2d27a7512f3eea394f62dacb940c8007257b186ff0.jpg" width="690" />  
 Figure 31—Correction for voltage effects
 
 The air-gap torque, which is the total torque applied to the rotor by the stator, is the torque that should be adjusted to specified voltage. Usually the magnitude of the torque due to friction and windage is large enough to be a significant part of the air-gap torque; therefore, Equation (7-4), Equation (7-5), and Equation (7-7) contain the term $T _ { F W } .$ Equation (7-6) contains this quantity because the friction and windage loss is not subtracted from the input power. If the torque, due to friction and windage, is not a significant part of the air-gap torque, it may be omitted from the calculations.
@@ -2842,10 +2772,10 @@ $$
 
 A time constant, in seconds, may be converted to per unit by dividing by $t _ { N } .$ However, in accordance with usual practice, this guide is arranged so that the formulas express time constants in seconds.
 
-![](images/IEEE 115-2009/75790a6c8eb3ed6242bf51a39dd3fcdac2ae421ee628bf2ab202cee3d368ed9f.jpg)  
+<img src="images/IEEE 115-2009/75790a6c8eb3ed6242bf51a39dd3fcdac2ae421ee628bf2ab202cee3d368ed9f.jpg" width="606" />  
 Figure 32—P.U. field excitation reciprocal excitation scale, $X _ { a d u } = 1 . 8 2$
 
-![](images/IEEE 115-2009/6fa3c5a74b8431a55674284fb25d96875d648e889efaf0d5696a8fc9df629e00.jpg)  
+<img src="images/IEEE 115-2009/6fa3c5a74b8431a55674284fb25d96875d648e889efaf0d5696a8fc9df629e00.jpg" width="673" />  
 Figure 33—P.U. field excitation nonreciprocal excitation scale
 
 ## 10. Tests for determining parameter values for steady-state conditions
@@ -2970,7 +2900,7 @@ The slip may also be determined by the use of a stroboscope energized from the s
 
 The slip frequency is the apparent rate of progression of the marks in the revolutions per second multiplied by the number of pairs of poles, and the slip is the ratio of slip frequency to the frequency of the applied voltage.
 
-![](images/IEEE 115-2009/216e04df9946e1ab8ee53e4506cc64435c2ddc2140f9d9d008163adec32a2ca4.jpg)  
+<img src="images/IEEE 115-2009/216e04df9946e1ab8ee53e4506cc64435c2ddc2140f9d9d008163adec32a2ca4.jpg" width="628" />  
 Figure 34—Slip method of obtaining quadrature-axis synchronous reactance
 
 ## 10.4.2.1 Precautions
@@ -3133,7 +3063,7 @@ It may be seen that if ${ X } _ { 2 t } = { \mathrm { X } ^ { \prime \prime } } 
 
 The machine is driven at rated speed with a sustained single-phase short circuit between two of the armature line terminals. A current transformer in the short-circuit connection provides current for an ammeter and the current coil of a single-phase wattmeter, as shown in Figure 35. A voltage transformer connected between one of the short-circuited terminals and the line terminal of the open phase provides voltage for a voltmeter and the potential coil of the wattmeter.
 
-![](images/IEEE 115-2009/6157a6f09617dcddcb31c76a3052a1f66e8e0f0ad353a714e6ab2e57aa783e3f.jpg)  
+<img src="images/IEEE 115-2009/6157a6f09617dcddcb31c76a3052a1f66e8e0f0ad353a714e6ab2e57aa783e3f.jpg" width="760" />  
 NOTE—The light lines are metering circuits supplied from the potential or current transformers.
 
 ## Figure 35—Diagram for determining negative-sequence impedance using method 3
@@ -3270,7 +3200,7 @@ With the neutral terminals of the windings connected together as for a normal op
 
 It is preferable that the machine be driven at normal speed, with the field short-circuited and with normal cooling. However, nearly the same values will be obtained with the rotor at standstill, and the test may, therefore, be conducted under this condition providing heating is not excessive. The conditions of the test should be stated.
 
-![](images/IEEE 115-2009/c6a0b60e6eaa576712995da09c5992f250b481d1cbefa5b0740f9e23223c4d59.jpg)  
+<img src="images/IEEE 115-2009/c6a0b60e6eaa576712995da09c5992f250b481d1cbefa5b0740f9e23223c4d59.jpg" width="760" />  
 NOTE—Light lines are shown for metering circuits for voltmeter and wattmeter potential coils.
 
 ## Figure 36—Test setup for $\scriptstyle z _ { 0 }$ measurement using method 1
@@ -3307,7 +3237,7 @@ P is the wattmeter reading (in per unit of base single-phase power) correspondin
 
 In this method, the windings of the three phases are connected in series, as shown in Figure 37. This method can be used only when both terminals of each phase are accessible for external connection. In other respects, this method is similar to method 1 (see 10.6.1.2). A single-phase alternating voltage is applied across the windings of the three phases in series, and readings of voltage and current are taken, if possible, for several values of current up to rated current or higher. If the zero-sequence resistance is to be determined or if the resistance correction is to be applied, readings of power input should also be taken. If the zero-sequence resistance is to be corrected for temperature, the temperature of armature winding, by resistance (see 6.7.5) or detector, should be determined for two or three of the higher currents as promptly as possible after the readings are taken and extrapolated back to the instant of reading.
 
-![](images/IEEE 115-2009/384889f402b4b80435eb08b3daead8f8c99f62e56b75c2c0b1800c502a5b7c15.jpg)  
+<img src="images/IEEE 115-2009/384889f402b4b80435eb08b3daead8f8c99f62e56b75c2c0b1800c502a5b7c15.jpg" width="665" />  
 Figure 37—Diagram for determining zero-sequence reactance using method 2
 
 ## 10.6.1.3.1 Parameter determination using method 2
@@ -3334,7 +3264,7 @@ The machine is driven at rated speed with a sustained short circuit from two lin
 
 This test should be terminated as promptly as possible. Serious overheating may result if the currents are carried too high or sustained for too long a time, particularly for cylindrical-rotor machines.
 
-![](images/IEEE 115-2009/6af05178d4061b369f5d704fece057cc43cb6154dbe387a860614535f4fb463e.jpg)  
+<img src="images/IEEE 115-2009/6af05178d4061b369f5d704fece057cc43cb6154dbe387a860614535f4fb463e.jpg" width="715" />  
 NOTE—Light lines are shown for potential coils  
 Figure 38—Diagram for determining zero-sequence reactance and resistance using method 3
 
@@ -3502,7 +3432,7 @@ An accurate knowledge of generator internal angle is essential when studying var
 
 This issue is discussed in more detail in IEEE Std 1110, where different saturation effects occurring in the direct axis of the machine, compared to the quadrature axis, are covered. An examination of a phasor diagram (see Figure 39) will assist in a better grasp of the definition given at the beginning of this subclause.
 
-![](images/IEEE 115-2009/8b1f129fade85b597250ded29715a4cbfaa8a0d8c15a2c24a18a2ad7d47b85c9.jpg)  
+<img src="images/IEEE 115-2009/8b1f129fade85b597250ded29715a4cbfaa8a0d8c15a2c24a18a2ad7d47b85c9.jpg" width="760" />  
 Figure 39—Phasor diagram for a synchronous machine
 
 Figure 39 indicates how the internal angle, δ, may be calculated, knowing $X _ { q s } ,$ , the saturated quadrature-axis synchronous reactance. The excitation of the machine field winding can also be calculated, knowing $X _ { d s } ,$ the saturated direct-axis synchronous reactance, and $X _ { a d s }$ , where $X _ { d s } - X _ { l } = X _ { a d s }$ . The stator leakage reactance is $X _ { l } .$ The phasor $X _ { a d s } \times i _ { f d }$ (product) corresponds to the internal field excitation in the Rankin reciprocal p.u. system, and this phasor is located on the quadrature axis. If δ is known from some type of measurement (see description below), certain quotients in the form of phasor magnitudes shown in Figure 39 may be used to calculate saturation factors $K _ { d }$ or $K _ { q } .$ These are numbers (unity or greater) to be divided into $X _ { a d u }$ and $X _ { a q u } ,$ , respectively. (See IEEE Std 1110 for more detail.)
@@ -3675,14 +3605,14 @@ Direct-axis parameters can be determined by the following methods:
 
 The direct-axis transient reactance is determined from the current waves of a three-phase short-circuit suddenly applied to the machine operating on open circuit at rated speed. The direct-axis transient reactance is equal to the ratio of the open-circuit voltage to the value of the armature current obtained by the extrapolation of the envelope of the ac component of the armature current wave to the instant of application of the short circuit when neglecting the rapid variation of current during the first few cycles. Figure 40 and Figure 41 illustrate this method of determining the direct-axis transient reactance.
 
-![](images/IEEE 115-2009/a8efbb1d4a75ad1263d8c3697b7a5224461ada75d2f4bf687590ff54e8c7c473.jpg)  
+<img src="images/IEEE 115-2009/a8efbb1d4a75ad1263d8c3697b7a5224461ada75d2f4bf687590ff54e8c7c473.jpg" width="760" />  
 Figure 40—Oscillogram of three-phase sudden short circuit: 1) Timing wave—Trace A; 2) Armature current—Traces C, E, and F; 3) Armature voltage—Traces B, D, and G
 
 For each test run, oscillograms should be taken, as described in 11.4.2 through 11.4.4, showing the shortcircuit current in each phase and an independent timing wave of uniform frequency or an equivalent record. Records of the armature voltages and the field current are also desirable, but are not essential for this test if the armature voltages just before the short circuit and the final steady-state field current are determined by indicating instruments. An oscillogram of field current is required if method 3 (see 11.11.4) is to be used to determine the short-circuit armature time constant. The voltage readings of the three phases should be well balanced.
 
 The rated-voltage value of direct-axis subtransient reactance may also be obtained using method 1 or method 2 (see 11.7.1.2). The direct-axis subtransient reactance is determined from the same three-phase suddenly applied short-circuit test as used for determining the transient reactance. For each phase, the values of the difference between the ordinates of curve B and the transient component (line C) as determined in this subclause are plotted as curve A (on the same sheet) to give the subtransient component of the short-circuit current as shown in Figure 41. The result is expected to be nearly a straight line on the semilogarithmic plot. Extending the straight line (line D) drawn to fit these points back to zero time gives the initial value of the subtransient component of the short-circuit current. Preference in locating line D should be given to the first few points, corresponding to the first few cycles after application of the short circuit, as they are normally the points that can be determined most accurately. The sum of the initial subtransient component, the initial transient component, and the sustained component for each phase gives the corresponding value of I″.
 
-![](images/IEEE 115-2009/934abedb01e30687d1bac8eb6aa8c94ae548df4385afc775598b0f70294072eb.jpg)  
+<img src="images/IEEE 115-2009/934abedb01e30687d1bac8eb6aa8c94ae548df4385afc775598b0f70294072eb.jpg" width="760" />  
 Figure 41—Analysis of ac component of short-circuit current (for one of three phrases)
 
 ## 11.7.1.2 Method 2. DC component from sudden short circuit
@@ -3707,14 +3637,14 @@ Equation (11-1) would be considered to apply to the current in this test if the 
 
 Figure 42 shows the connections that may be used for this test. One pole of the short-circuiting breaker may be used to short-circuit the field winding. A suitably sized protective resistor is used to prevent shortcircuiting the exciter. An exciter circuit breaker is controlled to open shortly after the short-circuiting breaker is closed.
 
-![](images/IEEE 115-2009/33b12583533852c1911814a1ae45c58746fb98e48718a695195c6e4c1ced18aa.jpg)  
+<img src="images/IEEE 115-2009/33b12583533852c1911814a1ae45c58746fb98e48718a695195c6e4c1ced18aa.jpg" width="754" />  
 Figure 42—Diagram for sudden short-circuit test for direct-axis transient reactance using method 2
 
 ## 11.7.1.3 Method 3. Voltage recovery
 
 The direct-axis transient reactance can be obtained from an oscillographic record of the line-to-line armature voltages following the sudden opening of a steady-state three-phase short circuit of the armature when the machine is running at rated speed with a selected value of excitation. The values of armature current in each phase are measured prior to opening the circuit. The circuit breaker should open all three phases as simultaneously as possible. In addition to the oscillographic record of the armature voltages during the transient, the steady-state voltages should be obtained either by stopping the oscillograph and then restarting it or by using instruments. The differential voltage, $E _ { \Delta } ,$ is obtained at frequent intervals by subtracting the average of the three rms voltages (obtained from the oscillogram) from the average of the three rms steady-state voltages. A semilogarithmic plot of the differential voltage is made versus time with the differential voltage on the logarithmic axis (see curve B of Figure 43). The transient component of differential voltage is the slowly varying portion of the plot and should be extrapolated back to the instant of the open circuit while neglecting the first few cycles of rapid change (see line C of Figure 43). The timezero value of this transient differential voltage is denoted by $E _ { \Delta 0 } ^ { \prime } ,$ as shown in the figure.
 
-![](images/IEEE 115-2009/326c2f15352c6cdcd6f3db3ddbaf0a96315714da53c82d404f276d56374333a8.jpg)  
+<img src="images/IEEE 115-2009/326c2f15352c6cdcd6f3db3ddbaf0a96315714da53c82d404f276d56374333a8.jpg" width="760" />  
 Figure 43—Voltage recovery test for transient reactance and time constant
 
 ## 11.8 Determination of transient and subtransient reactance values based on method 1, method ${ \mathfrak { 2 } } ,$ and method 3 in 11.7
@@ -3843,7 +3773,7 @@ $I ^ { \prime \prime }$ is the p.u. initial ac component of short-circuit curren
 
 Referring to 11.7.1.2, the absolute values of the initial dc components, in per unit, are designated (a), (b), and (c), where (a) is the largest value and (b) and (c) are smaller. Table 3 gives an example, and Figure 44 should be examined.
 
-![](images/IEEE 115-2009/d77df8f8ab17029cc3bb8fe0e67eadb029c176e21f44f8b25d6c719ed5b9ce42.jpg)  
+<img src="images/IEEE 115-2009/d77df8f8ab17029cc3bb8fe0e67eadb029c176e21f44f8b25d6c719ed5b9ce42.jpg" width="529" />  
 Figure 44—DC components of phase currents
 
 A weighted average of the initial ac components of the three short-circuit currents can be found by calculating and $I ^ { \prime \prime } { } _ { ( 1 ) } , I ^ { \prime \prime } { } _ { ( 2 ) } .$ , and ${ \cal I ^ { \prime \prime } } _ { ( 3 ) }$ taking a weighted value. The weighting is somewhat arbitrary. The three values of the p.u. ac component of current, $I ^ { \prime \prime } ,$ are obtained from Equation (11-8), Equation (11-9), and Equation (11-10).
@@ -3946,7 +3876,7 @@ The normal arrangement is “make before break.” In this case, the field disch
 
 The field current and voltage should first be measured simultaneously by instruments to obtain the field temperature by resistance (see 6.4.4) at the time of test. Immediately thereafter, the field circuit breaker is opened to short-circuit the field winding, and the armature voltage of one phase, field current, and field voltage are recorded by oscillograph.
 
-![](images/IEEE 115-2009/4eeb72e96d67eb0b6070d293551dea6114ea098478c3eb2f53ccb977c713e6c0.jpg)  
+<img src="images/IEEE 115-2009/4eeb72e96d67eb0b6070d293551dea6114ea098478c3eb2f53ccb977c713e6c0.jpg" width="651" />  
 Figure 45—Field-winding circuit for direct-axis transient open-circuit time constant using method 1
 
 ## 11.10.1.2 Method 2. Discharge resistor connection
@@ -3955,7 +3885,7 @@ The procedure for making this test is similar to that of method 1. The connectio
 
 The field voltage and current should be determined from the oscillogram at several instants of time during the portion of the transient that will be used in the analysis. The ratio of voltage to current is the resistance of the discharge resistor and should be calculated for each of these instants so that the variation in the value of resistance during the test can be examined. If the sum of the discharge resistance and field resistance varies more than 5% during the period of interest, a discharge resistor of greater heat dissipation or of less temperature-sensitive material should be used.
 
-![](images/IEEE 115-2009/c87363bcdccc59cd0686dcab7ad4e4875ff573857de443abd4d057e466c198b7.jpg)  
+<img src="images/IEEE 115-2009/c87363bcdccc59cd0686dcab7ad4e4875ff573857de443abd4d057e466c198b7.jpg" width="740" />  
 Figure 46—Field-winding circuit for direct-axis transient open-circuit time constant using method 2
 
 Substitution of a suitable semiconductor diode in place of the discharge resistor may be made. In this case, $R _ { D }$ may be small after opening the exciter circuit breaker and may be considered to be zero if justified by the trace of field voltage. Care should be exercised in the diode selection to ensure that its current-carrying capability is matched to the expected field discharge currents.
@@ -3984,7 +3914,7 @@ The oscillogram of field voltage can be used as a check to determine whether the
 
 The oscillogram of field current can be used to obtain a check value of the direct-axis transient open-circuit time constant using method 3 (see 11.10.4).
 
-![](images/IEEE 115-2009/d9670aa16ab3b368c1cd45f0440d50ca8548dcf47f212de5ee4def35b9c09dfd.jpg)  
+<img src="images/IEEE 115-2009/d9670aa16ab3b368c1cd45f0440d50ca8548dcf47f212de5ee4def35b9c09dfd.jpg" width="676" />  
 Figure 47—Determination of direct-axis transient open-circuit time constant
 
 ## 11.10.3 Parameter determination using method 2
@@ -4037,7 +3967,7 @@ The direct-axis subtransient open-circuit time constant is determined from the v
 
 NOTE—Line C and curve B are replotted from Figure 43 to obtain a better time scale. A semilogarithmic plot of the subtransient voltage versus time is made, with the voltage on the logarithmic axis
 
-![](images/IEEE 115-2009/021a4560d486ad2f69cbeaf97a2160fe4d81e635430b1ffde6f2d4c26d447a91.jpg)  
+<img src="images/IEEE 115-2009/021a4560d486ad2f69cbeaf97a2160fe4d81e635430b1ffde6f2d4c26d447a91.jpg" width="567" />  
 Figure 48—Voltage recovery test for direct-axis subtransient open-circuit time constant
 
 A straight line (line D of Figure 48) is fitted to this plot, and preference is given to the earliest points if they do not follow a linear trend. The direct-axis subtransient open-circuit time constant is the time, in seconds, on the straight line corresponding to 1/e, or 0.368, times the ordinate of the line at the instant of opening the circuit.
@@ -4157,7 +4087,7 @@ Spline functions yield smooth interpolating curves that are less likely to exhib
 An example of envelope data obtained using cubic spline interpolation, in the case of a typical salient-pole machine, is shown in Figure 49.
 
 IEEE Std 115-2009 IEEE Guide for Test Procedures for Synchronous Machines Part II—Test Procedures and Parameter Determination for Dynamic Analysis  
-![](images/IEEE 115-2009/5b31b32901f5c9194427219be8151d7480f61f54fde3cb4761230757755b979d.jpg)  
+<img src="images/IEEE 115-2009/5b31b32901f5c9194427219be8151d7480f61f54fde3cb4761230757755b979d.jpg" width="760" />  
 Figure 49—Component data for automatic analysis
 
 ## 11.12.4 Computation of symmetrical and dc components
@@ -4218,11 +4148,11 @@ $V _ { 0 }$ is the terminal phase-voltage prior to the short-circuit, in rms kil
 
 a) Transient data: ∆i(t)
 
-![](images/IEEE 115-2009/8a7e7d5c8d2a6436522fd0fe2a47cefa7bcd7f67189e2af3e45600db5c8fa08c.jpg)
+<img src="images/IEEE 115-2009/8a7e7d5c8d2a6436522fd0fe2a47cefa7bcd7f67189e2af3e45600db5c8fa08c.jpg" width="723" />
 
-![](images/IEEE 115-2009/b585295e91e0f230a5709b897ff37bd3f2c37ad95321f938bce2e1e70a47393f.jpg)
+<img src="images/IEEE 115-2009/b585295e91e0f230a5709b897ff37bd3f2c37ad95321f938bce2e1e70a47393f.jpg" width="760" />
 
-![](images/IEEE 115-2009/4c4eeed774dcb1ebdfeaa4d28c69fa23d6f884e5a5de22af33fdbda39b711a5b.jpg)  
+<img src="images/IEEE 115-2009/4c4eeed774dcb1ebdfeaa4d28c69fa23d6f884e5a5de22af33fdbda39b711a5b.jpg" width="760" />  
 Figure 50—Decoupled time-scales analysis
 
 ## 11.12.6 Subtransient straight-line representation
@@ -4299,7 +4229,7 @@ I is the line current, in per unit of base line current
 
 As quickly as possible, the test voltage is removed, and the same voltage is applied to another pair of terminals in the same way. A quantity Y is determined from these readings by the method of Equation (11- 37). Then the test voltage is applied to the third pair of terminals, from which Z is obtained in a similar manner. The order in which the terminal pairs are selected is immaterial. It is important that the rotor position remain the same throughout this test. Blocking of the rotor to prevent turning should be used if necessary.
 
-![](images/IEEE 115-2009/3c04078eba3bd8c0b2b9580e85d39f62c5d9db90cb8ef4cb656df565e8feb6ae.jpg)  
+<img src="images/IEEE 115-2009/3c04078eba3bd8c0b2b9580e85d39f62c5d9db90cb8ef4cb656df565e8feb6ae.jpg" width="760" />  
 Figure 51—Diagram for determining direct-axis subtransient reactance by method 3
 
 ## 11.13.1.2 Parameter determination using method 3
@@ -4475,7 +4405,7 @@ $L _ { d } ( s ) , L _ { q } ( s )$ and $G ( s )$ [or $s G ( s ) ]$ are describe
 These equations also lead to the concept of a two-port network for the direct axis and one port for the quadrature axis. Figure 52 is a block diagram representation of Equation (12-1). Note that a second “port” has been drawn for the quadrature axis for completeness, but it, in fact, is inaccessible.
 
 IEEE Std 115-2009 IEEE Guide for Test Procedures for Synchronous Machines Part II—Test Procedures and Parameter Determination for Dynamic Analysis  
-![](images/IEEE 115-2009/d92d16c2d04beeb88af354215fc3daa55fafa680649a5fa1ed7cadd45f38506e.jpg)  
+<img src="images/IEEE 115-2009/d92d16c2d04beeb88af354215fc3daa55fafa680649a5fa1ed7cadd45f38506e.jpg" width="692" />  
 Figure 52—Two-port direct-axis and quadrature-axis representation based on Equation (12-1)
 
 ## 12.1.3.1 Definition of operational parameters for direct and quadrature axes
@@ -4502,9 +4432,9 @@ Canay [B9] describes how the above-noted transfer functions may be developed int
 
 Note that in Figure 53, on the direct axis, an additional inductance, $L _ { f l d } ,$ is shown. This inductance has been identified in recent literature as a differential leakage inductance. It was shown in Rusche et al. [B43] that $L _ { f l d }$ equals the difference between the relatively large mutual inductances. $L _ { m f l d }$ is the mutual inductance from the field winding to an equivalent rotor iron circuit or rotor damper bar circuit. $L _ { a d }$ is the mutual inductance between the field winding and the stator. Thus $L _ { f l d } = L _ { m f l d } - L _ { a d }$ . In turbine generators, $L _ { m f l d }$ is slightly greater than $L _ { a d } ,$ and thus $L _ { f l d }$ usually has a positive value. In hydro generators, the opposite is true, and $L _ { f l d }$ often has a negative value.
 
-![](images/IEEE 115-2009/8a252fbe3e97d929584917e1ea1ba1a29b5a3203ade01830e299ddd7941442b2.jpg)
+<img src="images/IEEE 115-2009/8a252fbe3e97d929584917e1ea1ba1a29b5a3203ade01830e299ddd7941442b2.jpg" width="618" />
 
-![](images/IEEE 115-2009/61aaca9475e6128eadbe1b903e65afa8de14f4e7f0f1a5897ca9c7e99c0a65d5.jpg)  
+<img src="images/IEEE 115-2009/61aaca9475e6128eadbe1b903e65afa8de14f4e7f0f1a5897ca9c7e99c0a65d5.jpg" width="493" />  
 Figure 53—Complete direct-axis equivalent and quadrature-axis equivalent (second-order model)
 
 Canay [B9] also shows that ignoring $L _ { f l d ^ { \prime } }$ by assuming $L _ { _ { m f l d } }$ equals $L _ { a d ^ { * } }$ results in inaccurate calculation of field current responses under generator transient conditions. This omission of $L _ { f l d }$ is permissible if only stator responses to generator transient conditions are of importance and if field excitation is held constant.
@@ -4561,13 +4491,13 @@ Normal precautions to avoid overloading inputs and outputs of instruments should
 
 Reducing or eliminating the effect of contact resistances is important to the accuracy of the measurements, particularly on the armature winding. The current metering shunt for the armature should be bolted directly to the conductor in the isolated phase bus and as close to the generator terminals as possible; conducting grease should be used to enhance the contact. As noted in 12.2.2, an instrument having differential inputs is preferred for making the measurements. Figure 55 shows the proper connection of the test leads for such a device. If an instrument with single ended inputs (common low side) is used, then the connections in Figure 56 are appropriate.
 
-![](images/IEEE 115-2009/62f43f9d46bb099ffbafdfa639625047ab504c6ff0be2ed6e2efface85da1e92.jpg)  
+<img src="images/IEEE 115-2009/62f43f9d46bb099ffbafdfa639625047ab504c6ff0be2ed6e2efface85da1e92.jpg" width="760" />  
 Figure 54—Test setup for direct-axis measurements
 
-![](images/IEEE 115-2009/20c52c2b9681ed05bc6d157af903cfaf6cfa3cec612d2893e2c6816d3ff12c67.jpg)  
+<img src="images/IEEE 115-2009/20c52c2b9681ed05bc6d157af903cfaf6cfa3cec612d2893e2c6816d3ff12c67.jpg" width="760" />  
 Figure 55—Connections for differential inputs
 
-![](images/IEEE 115-2009/0395de49d94884bfc906379ff0f9ef39c1a14584b82172824c8ae1cb8370c168.jpg)  
+<img src="images/IEEE 115-2009/0395de49d94884bfc906379ff0f9ef39c1a14584b82172824c8ae1cb8370c168.jpg" width="760" />  
 Figure 56—Connections for single-ended inputs
 
 Current metering shunts are used to measure the test current supplied to the armature winding and the induced field current. Shunt rating should be matched to the maximum and minimum currents to appear in the respective windings. For the test schematics in this specification, the induced field current will not exceed
@@ -4674,7 +4604,7 @@ The most direct way is to obtain the magnitude of the low-frequency asymptote of
 
 Positioning the rotor is accomplished by temporarily connecting the power amplifier as in Figure 57. Drive the amplifier with an approximately 100 Hz sinusoidal signal, and measure the induced field voltage with an oscilloscope. Turn the generator rotor slowly until the induced field voltage observed on the oscilloscope is zeroed. At this point, the magnetic axis of the field winding is aligned with that of the series connection of phases a and b that will be used for the direct-axis tests.
 
-![](images/IEEE 115-2009/a9761423977aca625121eb4194058a7ef2941918f6a976688b92e8bde56cb62a.jpg)  
+<img src="images/IEEE 115-2009/a9761423977aca625121eb4194058a7ef2941918f6a976688b92e8bde56cb62a.jpg" width="760" />  
 Figure 57—Positioning of rotor for direct-axis tests
 
 ## 12.3.3 Direct-axis tests
@@ -4699,10 +4629,10 @@ $$
 
 $Z _ { d } ( s )$ quantities are plotted in Figure 58 and Figure 59.
 
-![](images/IEEE 115-2009/83e3f3b7ae9cd49792cde69ccd7c576cc6b3918545771205cc0b7de420fc3395.jpg)  
+<img src="images/IEEE 115-2009/83e3f3b7ae9cd49792cde69ccd7c576cc6b3918545771205cc0b7de420fc3395.jpg" width="760" />  
 Figure 58—Direct-axis impedance (field-shorted)
 
-![](images/IEEE 115-2009/edaa9148653555e70fb3069081b397f0cac88f3808fe986c631714cdedeb0edb.jpg)  
+<img src="images/IEEE 115-2009/edaa9148653555e70fb3069081b397f0cac88f3808fe986c631714cdedeb0edb.jpg" width="760" />  
 Figure 59—Resistive component of $Z _ { a r m d } ( s )$
 
 To obtain $R _ { a } ,$ plot the real, or resistive, component of armature impedance, $Z _ { a r m d } ( s )$ , as a function of frequency and extrapolate it to zero frequency to get the dc resistance of the two phases of the armature winding in series, $2 R _ { a }$ . Care should be taken to obtain this resistance with as much accuracy and resolution as possible; otherwise, large errors in the low-frequency values for operational inductance will result. Typically, a measurement resolution of 1 part in 1000 is required at the very low frequencies. If the instrument being used cannot achieve this level of accuracy, satisfactory results can be obtained by spacing the measurements closer than 10 per decade and drawing a line through the scatter of test points. Note that $R _ { a }$ obtained by this method should be close to the value for the armature resistance quoted by the manufacturer.
@@ -4717,7 +4647,7 @@ The variable s is defined in 12.1.3.1.
 
 Interpretation and utilization of $L _ { d } ( s )$ data, which are plotted in Figure 60, are considered in 12.5.
 
-![](images/IEEE 115-2009/44f96b491f7ac2cd6cef2fdb3e418a9e2d7477d5cb79914367f3835cc8d20b57.jpg)  
+<img src="images/IEEE 115-2009/44f96b491f7ac2cd6cef2fdb3e418a9e2d7477d5cb79914367f3835cc8d20b57.jpg" width="760" />  
 Figure 60—Direct-axis operational inductance (field-shorted)
 
 ## 12.3.3.2 Measurement of sG(s)
@@ -4730,7 +4660,7 @@ $$
 
 will lead to a plot similar to Figure 61. The cosine $3 0 ^ { \circ }$ factor in Equation (12-13), Equation (12-14), and Equation (12-15) recognizes the physical or electrical phase displacement between the field (as aligned in 12.3.2) and either phase b or c.
 
-![](images/IEEE 115-2009/db7dd470bcf6f6cfbbf2357ddc6584c7e698846e30ac082eaab6b0b8ad4bfdb0.jpg)  
+<img src="images/IEEE 115-2009/db7dd470bcf6f6cfbbf2357ddc6584c7e698846e30ac082eaab6b0b8ad4bfdb0.jpg" width="760" />  
 Figure 61—Standstill armature to field transfer function with field shorted = sG(s)
 
 ## 12.3.3.3 Measurement of $Z _ { a f o } ( \pmb { \mathscr { s } } )$
@@ -4743,7 +4673,7 @@ $$
 
 When plotted, these points will be similar to Figure 62. This completes those direct-axis tests that are usually performed.
 
-![](images/IEEE 115-2009/bd73f26e4ae11a4c1d49e68991be2d3d8529cc408dfc6d68d2e48d30523bc7d6.jpg)  
+<img src="images/IEEE 115-2009/bd73f26e4ae11a4c1d49e68991be2d3d8529cc408dfc6d68d2e48d30523bc7d6.jpg" width="760" />  
 Figure 62—Standstill armature to field transfer impedance with field open $\mathbf { \varepsilon } = Z _ { a f o } ( \pmb { \mathscr { s } } )$
 
 ## 12.3.3.4 Measurement of $Z _ { f a o } ( s )$
@@ -4776,7 +4706,7 @@ $$
 
 $Z _ { q } ( s )$ quantities are plotted in Figure 63.
 
-![](images/IEEE 115-2009/b73b8b6cdb02e1fe9f3e1ca9ec73791c028570b72ece4dddd49d2fd1ec8c09e1.jpg)  
+<img src="images/IEEE 115-2009/b73b8b6cdb02e1fe9f3e1ca9ec73791c028570b72ece4dddd49d2fd1ec8c09e1.jpg" width="760" />  
 Figure 63—Quadrature-axis impedance
 
 Note that the dc resistance of one phase of the armature winding, $R _ { a } ,$ should be nominally the same as obtained during the direct-axis tests. However, because of the sensitivity of the results to this value, it should be obtained again using the quadrature-axis data and the techniques in 12.3.3.1 in case a change in the winding temperature has altered its value since the direct-axis tests.
@@ -4789,7 +4719,7 @@ $$
 
 where s was defined in 12.1.3.1. Interpretation and utilization of $L _ { q } ( s )$ data, which are plotted in Figure 64, are considered in detail in 12.5.
 
-![](images/IEEE 115-2009/d7838f2ff93fe75a40a27af2d867f6d049544e89bc7d3ff9ebd7f07e68a07236.jpg)  
+<img src="images/IEEE 115-2009/d7838f2ff93fe75a40a27af2d867f6d049544e89bc7d3ff9ebd7f07e68a07236.jpg" width="760" />  
 Figure 64—Quadrature-axis operational inductance
 
 ## 12.4 Interpretation of test data
@@ -4800,10 +4730,10 @@ a) Structure: For the direct-axis network, it is possible to choose between the 
 
 For each of the direct-axis models in Figure 65, whether first, second, or third order, the test data must be interpreted as a complete set. The same rule applies to the quadrature-axis models of Figure 66. For consistency, if a third-order model is chosen for the direct axis, a third-order model is also recommended for the quadrature axis.
 
-![](images/IEEE 115-2009/93ffa73cf99218355657bd3426db0fbcd37858a57233160a009e14f910043cb9.jpg)  
+<img src="images/IEEE 115-2009/93ffa73cf99218355657bd3426db0fbcd37858a57233160a009e14f910043cb9.jpg" width="760" />  
 Figure 65—Direct-axis equivalent circuits
 
-![](images/IEEE 115-2009/fc2386f254c3672fdb7627ea6e7d538bb3724613dca1e1a4a3cd3b579fe76446.jpg)  
+<img src="images/IEEE 115-2009/fc2386f254c3672fdb7627ea6e7d538bb3724613dca1e1a4a3cd3b579fe76446.jpg" width="595" />  
 Figure 66—Quadrature-axis equivalent circuits
 
 b) P.U. system: It is well known that different choices of the p.u. system and/or the armature leakage reactance can lead to networks with markedly different parameter values. In particular, a network with or without $L _ { f l d } , L _ { f l 2 d } .$ or $L _ { f 2 d }$ can be constructed for the same machine (see IEEE Std 1110).
@@ -5290,104 +5220,6 @@ This reference also relates the measurements derived from the preceding equation
 
 ## (informative)
 
-## Bibliography
-
-[B1] Adkins, B., and Harley, R.G., The General Theory of Alternating Current Machines: Application to Practical Problems. London: Chapman & Hill, 1975.
-
-[B2] Aliprantis, D. C., Sudhoff, S. D., and Kuhn, B. T., “Experimental Characterization Procedure for a Synchronous Machine Model with Saturation and Arbitrary Rotor Network Representation,” IEEE Transactions on Energy Conversion, vol. EC-20, no. 3, pp. 595–603, Sept. 2005.
-
-[B3] ANSI S1.6, Preferred frequencies, frequency levels, and band numbers for acoustical measurements. 10
-
-[B4] Auckland, D. W., Kabir, S. M. L., and Shuttleworth, R., “Generator Model for Power System Studies,” IEE Proceedings C, 137, pp. 333–390, Nov. 1990.
-
-[B5] Beckwith, Sterling, “Approximating Potier Reactance,” AIEE Transactions, vol. 56, pp. 813–818, July 1937.
-
-[B6] Bortoni, E. C., and Jardini, J. A., “Experience with standstill frequency response (SSFR) testing and analysis of salient pole synchronous machines,” IEEE Transactions on Energy Conversion, vol. EC-19, no. 4, pp. 687–691, Dec. 2004.
-
-[B7] Bortoni, E. D. C., and Jardini, J. A., “Synchronous Machines Parameter Identification Using Load Rejection Test Data,” IEEE Transactions on Energy Conversion, vol. 17, no. 2, pp. 242–247, June 2002.
-
-[B8] Canay, I. M., “A new method of determining q-axis quantities of a synchronous machine,” ETZ A, vol. 86, pp. 561–568, 1965.
-
-[B9] Canay, I. M., “Causes of Discrepancies on Calculation of Rotor Quantities and Exact Equivalent Diagrams of the Synchronous Machine,” IEEE Transactions on Power Apparatus and Systems, vol. PAS-88, pp. 1114–1120, July 1969.
-
-[B10] Canay, I. M., “Determination of Model Parameters of Machines from the Reactance Operators xd(js), xq(js)” and “Modeling of Alternating-Current Machines Having Multiple Rotor Circuits,” IEEE Transactions on Energy Conversion, vol. EC-8, no. 2, pp. 272–279 and pp. 280–296, June 1993.
-
-[B11] Concordia, C., Synchronous Machines – Theory and Performance. New York: John Wiley, 1951.
-
-[B12] Coultes, M. E., and Watson, W., “Synchronous Machine Models by Standstill Frequency Response Tests,” IEEE Transactions on Power Apparatus and Systems, vol. PAS-100, no. 4, pp. 1480–1489, Apr. 1981.
-
-[B13] Dandeno, P. L., Kundur, P., Poray, A. T., and Coultes, M. E., “Validation of Turbogenerator Stability Models by Comparison with Power Systems Tests,” IEEE Transactions on Power Apparatus and Systems, vol. PAS-100, no. 4, pp. 1637–1645, Apr. 1981.
-
-[B14] de Boor, C., A Practical Guide to Splines. New York: Springer-Verlag, 1978.
-
-NOTE—FORTRAN programs included in this book are now available in Matlab Spline Toolbox [B39].
-
-[B15] De Mello, F. P., and Hannett, L. N., “Validation of Synchronous Machine Models and Derivation of Model Parameters from Tests,” IEEE Trans. on Power Apparatus and Systems, vol. PAS-100, no. 2, pp. 662–672, Feb. 1981.
-
-[B16] De Mello, F. P., Hannett, L. N., and Willis, J. R., “Determination of Synchronous Machine Stator and Field Leakage Inductances from SSFR Tests,” IEEE Transactions, PWRS vol. 3, no. 4, pp. 1625–1632, Nov. 1988.
-
-[B17] Diggle, R., and Dineley, J. L., “Generator Works Testing: Sudden-Short-Circuit or Standstill Variable-Frequency-Response Method,” IEE Proceedings C, 128(4), pp.177–182, July 1981.
-
-[B18] Duesterhoeft, W. C., “The Negative-Sequence Reactance of an Ideal Synchronous Machine,” AIEE Transactions, vol. 68, part 1, pp. 510–514, and discussion by W. A. Lewis, pp. 513, 514, 1947.
-
-[B19] EPRI Report EL-1424, “Determination of Synchronous Machine Stability Study Constants,” vol. 1, Sept. 1980, Westinghouse Electric Corporation, and vol. 2, Dec. 1980, Ontario Hydro. [Two of four reports on EPRI Project 997] <sup>11</sup>
-
-[B20] EPRI Report EL-5036, 1982, Electric Generator—Vol. 1.
-
-[B21] EPRI Report EL-5736, Confirmation of Test Methods for Synchronous Machine Dynamic Performance Models, 1988.
-
-[B22] Harrigton, D., and Whittlesey, J. I., “The Analysis of Sudden Short-Circuit Oscillograms of Steam Turbine Generators,” AIEE Transactions, vols.78 and 79, pp. 551–565, 1959.
-
-[B23] Hirayama, K., “Practical Detailed Model for Generators,” IEEE Transactions on Energy Conversion, vol. 10, no. 1, pp. 105–110, Mar. 1995.
-
-[B24] Hooke, R., and Jeeves, T., “Direct Search Solution of Numerical and Statistical Problems,” J. Assoc. Comput, vol. 8, no. 2, Apr. 1961.
-
-NOTE—Such a procedure is now available in Matlab [B39].
-
-[B25] Hurley, J. D., and Schwenk, H. R., “Standstill Frequency Response Modeling and Evaluation by Field Tests on a 645 MVA Turbine Generator,” IEEE Transactions on Power Apparatus and Systems, vol. PAS-100, no. 2, pp. 828–836, Feb. 1981.
-
-[B26] IEC 60034-4:1985, Rotating electrical machines—Part 4: Methods for determining synchronous machine quantities from tests.<sup>12</sup>
-
-[B27] IEEE Committee Report (P. L. Dandeno, Chair) “Supplementary Definitions and Associated Test Methods for Obtaining Parameters for Synchronous Machine Stability Study Simulations.” IEEE Transactions on Power Apparatus and Systems, vol. PAS-99, no. 4, pp. 1625–1633, July–Aug. 1980. <sup>13</sup>
-
-[B28] IEEE PES WG 12 Report (P. L. Dandeno, Chair), “Experience with standstill frequency response (SSFR) testing and analysis of salient pole synchronous machines,” IEEE Trans. Energy Conversion., vol. 14, no. 4, pp. 1209–1217, Dec. 1999.
-
-[B29] The IEEE Standards Dictionary: Glossary of Terms & Definitions.
-
-[B30] IEEE Std C50.12<sup>™</sup>, IEEE Standard for Salient-Pole 50 Hz and 60 Hz Synchronous Generators and Generator/Motors for Hydraulic Turbine Applications Rated 5 MVA and Above.<sup>14</sup>
-
-[B31] IEEE Std 1<sup>™</sup>, IEEE Recommended Practice—General Principles for Temperature Limits in the Rating of Electrical Equipment and for the Evaluation of Electrical Insulation.
-
-[B32] IEEE Std 1255<sup>™</sup>, IEEE Guide for Evaluation of Torque Pulsation During Starting of Synchronous Motors.
-
-[B33] Kamwa, I., Pilote, M., Carle H., Viarouge, P., Mpanda-Mabwe B., and Crappe, R., “Computer Software to Automate the Graphical Analysis of Sudden-Short-Circuit Oscillograms of Large Synchronous Machines,” IEEE Transactions on Energy Conversion, vol. 10, no. 3, pp. 399–405, Sept. 1995.
-
-[B34] Kamwa, I., Viarouge, P., and Dickinson, J., “Identification of Generalized Models of Synchronous Machines from Time-Domain Tests,” IEE Proceedings C, 138(6), pp. 485–498, Nov. 1991.
-
-[B35] Kamwa, I., Viarouge, P., and Mahfoudi, R., “Phenomenological Models of Large Synchronous Machines from Short-Circuit Tests During Commissioning—A Classical/Modern Approach,” IEEE Transactions on Energy Conversion, vol. EC-9, no. 1, pp. 85–97, Mar. 1994.
-
-[B36] Kilgore, L. A., “Calculation of Synchronous Machine Constants,” AIEE Transactions, vol. 50, pp. 1201–1213, Dec. 1931.
-
-[B37] March, L. A., and Crary, S. B., “Armature Leakage Reactance of Synchronous Machines,” AIEE Transactions, vol. 54, pp. 378–381, April 1935.
-
-[B38] Marxsen, A. L., and Morsztyn, K., “Analysis of Synchronous Machine Transient Tests Using a Microcomputer,” IEE Proceedings, 124(4), pp. 377–380, 1977.
-
-[B39] The MathWorks, Version R2007b, Matlab & Simulink Software.
-
-[B40] Minnich, S. H., “Small Signals, Large Signals and Saturation in Generator Modeling,” IEEE Transactions on Energy Conversion, vol. EC-1, pp. 94–102, Mar. 1986.
-
-[B41] Mohamed, A., Hussain, A., Zali, S. M., and Ariffin, A., “A Systemic Approach in Estimating the Generator Parameters,” Electric Power Components and Systems, vol. 30, pp. 301–313, 2002.
-
-[B42] Rankin, A. W., “Per unit Impedance of Synchronous Machines,” AIEE Transactions, vol. 64, pp. 569–572 and pp. 839–841, Aug. 1945.
-
-[B43] Rusche, P. A. E., Brock, G. J., Hannett, L. N., and Willis, J. R., “Test and Simulations of Network Dynamic Response Using SSFR and RTDR Derived Synchronous Machine Models,” IEEE Transactions on Energy Conversion, vol. 5, no.1, pp. 145–155, Mar. 1990.
-
-[B44] Shackshaft, G., “Implementation of New Approach to the Determination of Synchronous-Machine Parameters from Test,” IEE Proceedings, vol. 124, no. 12, pp. 1170–1177, 1977.
-
-[B45] Umans, S. D., Mallick, J. A., and Wilson, G. L., “Modeling of Solid Rotor Turbogenerators—Parts I and II,” IEEE Transactions, PAS-97, pp. 269–291, Jan./Feb. 1978.
-
-[B46] Wamkeue, R., Baetscher, F., and Kamwa, I., ‘‘Hybrid State Model Based Time-domain Identification of Synchronous Machine Parameters from Saturated Load Rejection Test Records,’’ IEEE Transactions on Energy Conversion, vol. 23, no. 1, pp. 68–77, Mar. 2008.
-
 ## Annex B
 
 (normative)
@@ -5654,9 +5486,9 @@ $$
 \begin{array}{l} {x _ {d} (s) = x _ {d} \frac {(1 + s T _ {d} ^ {\prime}) (1 + s T _ {d} ^ {\prime \prime})}{(1 + s T _ {d 0} ^ {\prime}) (1 + s T _ {d 0} ^ {\prime \prime})} = x _ {d} + (x _ {d} ^ {\prime} - x _ {d}) \frac {s T _ {d 0} ^ {\prime}}{1 + s T _ {d 0} ^ {\prime}} + (x _ {d} ^ {\prime \prime} - x _ {d} ^ {\prime}) \frac {s T _ {d 0} ^ {\prime \prime}}{1 + s T _ {d 0} ^ {\prime \prime}}} \\ {x _ {q} (s) = x _ {q} \frac {(1 + s T _ {q} ^ {\prime})}{(1 + s T _ {q 0} ^ {\prime})} = x _ {q} + (x _ {q} ^ {\prime} - x _ {q}) \frac {s T _ {q 0} ^ {\prime}}{1 + s T _ {q 0} ^ {\prime}}} \end{array}\tag{F-2}
 $$
 
-![](images/IEEE 115-2009/53b554e4a44cc45e0223f1c422050aa51c5c15758d438ba5527ada1a84f8a33f.jpg)
+<img src="images/IEEE 115-2009/53b554e4a44cc45e0223f1c422050aa51c5c15758d438ba5527ada1a84f8a33f.jpg" width="601" />
 
-![](images/IEEE 115-2009/a692d6cf3604c9411bf00e6f03564f43e9278634a2a989c63a2fc69c171cbf54.jpg)  
+<img src="images/IEEE 115-2009/a692d6cf3604c9411bf00e6f03564f43e9278634a2a989c63a2fc69c171cbf54.jpg" width="515" />  
 Figure F.1—Equivalent circuits of synchronous generator
 
 $\Delta i _ { d } ( s ) = \frac { I _ { d } } { s }$ and $\Delta i _ { q } ( s ) = \frac { I _ { q } } { s }$ since the field voltage is maintained constant during the whole load rejection test $( \Delta \nu _ { f } ( s ) = 0 )$ . The armature flux transients given by Equation (F-1) are given in time domain by Equation (F-3).
@@ -5735,7 +5567,7 @@ $$
 
 Figure F.2 illustrates the terminal voltage of the load rejection test of a purely capacitive load performed on a small laboratory 208 V, 1.5 kVA, four-pole, 60 Hz, synchronous turbine generator. The steady-state terminal voltage and current prior to the load rejection are $E _ { a } = 0 . 5 2 3 2 \mathrm { p . u }$ . and $I _ { a } = 0 . 1 6 \mathrm { p . u }$ . with the total reactive power of $Q = - 0 . 0 8 3 7 1 2 { \mathrm { p . u } }$
 
-![](images/IEEE 115-2009/caf4e668f7727aa6cd03cce8decf5046c9eacfdbc6fb8728495d85b550c09506.jpg)  
+<img src="images/IEEE 115-2009/caf4e668f7727aa6cd03cce8decf5046c9eacfdbc6fb8728495d85b550c09506.jpg" width="760" />  
 Figure F.2—Terminal voltage following load rejection of purely capacitive load
 
 From Figure F.2, $V _ { q \infty } = 0 . 4 1 3 6 \mathrm { p . u . }$ . The direct-axis reactance is computed from Equation (F-14) by the following:
@@ -5760,7 +5592,7 @@ $$
 x _ {d} ^ {\prime \prime} = x _ {d} ^ {\prime} - \frac {V _ {q 0} ^ {\prime \prime}}{I _ {a}} = 0. 1 4 1 - \frac {0 . 1 0 9 6 - 0 . 0 9 2}{0 . 1 6} = 0. 0 3 1 \mathrm{p.u.}
 $$
 
-![](images/IEEE 115-2009/059f58125387fb3372ce923ed64747991d37bb20bc822801d67fde10b8739050.jpg)  
+<img src="images/IEEE 115-2009/059f58125387fb3372ce923ed64747991d37bb20bc822801d67fde10b8739050.jpg" width="760" />  
 Figure F.3—Transient and subtransient terminal voltage
 
 In general, $T _ { d 0 } ^ { \prime \prime }$ is smaller than $T _ { d 0 } ^ { \prime }$ for $t \gt 3 T _ { d 0 } ^ { \prime }$ . The subtransient can then be neglected, and the transient period is given by Equation (F-15).
@@ -5775,7 +5607,7 @@ $$
 \ln \left(v _ {q} ^ {\prime} (t)\right) = \ln \left(v _ {t} (t) - V _ {q \infty}\right) = \ln \left(V _ {q 0} ^ {\prime} e ^ {\left(- \frac {t}{T _ {d 0} ^ {\prime}}\right)}\right) = \ln \left(V _ {q 0} ^ {\prime}\right) - \frac {t}{T _ {d 0} ^ {\prime}}\tag{F-16}
 $$
 
-![](images/IEEE 115-2009/9d59698431c7babd6ce845d0b329b645699a60a9382a572cb3155786bb2b7f89.jpg)  
+<img src="images/IEEE 115-2009/9d59698431c7babd6ce845d0b329b645699a60a9382a572cb3155786bb2b7f89.jpg" width="760" />  
 Figure F.4—Semilogarithmic plot of transient terminal voltage $\nu _ { q } ^ { ' } ( t )$ as a function of time
 
 Similarly, for the subtransient terminal voltage, Equation (F-17) is true.
@@ -5793,7 +5625,7 @@ v _ {q} (t) = 0. 4 1 3 6 + 0. 0 8 7 e ^ {\left(\frac {- t}{0 . 3 7}\right)} + 0.
 $$
 
 Figure F.5 compares model and actual data.  
-![](images/IEEE 115-2009/7d01e9ba2081f24ac33b5c5a03b4b62bec4f314375cc772b9f9a0fe0c47055ed.jpg)  
+<img src="images/IEEE 115-2009/7d01e9ba2081f24ac33b5c5a03b4b62bec4f314375cc772b9f9a0fe0c47055ed.jpg" width="760" />  
 Figure F.5—Comparison between model and actual data
 
 ## Annex G
@@ -5824,10 +5656,10 @@ $$
 
 The inductance based on this value is called the incremental inductance. This value is often used in circuit calculations. The incremental inductance is low at both low and high flux densities and might reach a maximum somewhere in between.
 
-![](images/IEEE 115-2009/18e95df8dc1350702b7bc6e882bb195a2b52b03a98a7c210f2d9c8391cb29fe7.jpg)  
+<img src="images/IEEE 115-2009/18e95df8dc1350702b7bc6e882bb195a2b52b03a98a7c210f2d9c8391cb29fe7.jpg" width="693" />  
 Figure G.1—Magnetic nonlinearity of iron—B-H loops
 
-![](images/IEEE 115-2009/22997964b0304836542e1b2dc858048e75e325b50158740aae90b1bf835ffe39.jpg)  
+<img src="images/IEEE 115-2009/22997964b0304836542e1b2dc858048e75e325b50158740aae90b1bf835ffe39.jpg" width="682" />  
 Figure G.2—Magnetic nonlinearity of iron—locus of tip of B-H loops
 
 Since SSFR tests are done using very low currents (typically 40 A), compared to rated armature current, the low-level iron nonlinearity cannot be ignored. In short, the values of iron-dependent inductance measured during SSFR tests will be lower than unsaturated values on the air-gap line. Therefore, $L _ { a d }$ and $L _ { a q }$ in the equivalent circuits derived to match SSFR test data need to be adjusted upward to achieve an unsaturated model for the machine. Generally, the size of the adjustments to $L _ { a d }$ and $L _ { a q }$ will be less if higher test currents are used. These concepts have been discussed in more detail by Minnich [B40].
@@ -5998,12 +5830,12 @@ Refer to the definitions associated with Equation (12-21). For this two-pole mac
 
 This “ideal” turns ratio can be compared to $N _ { a \prime } ( \mathrm { b a s e } ) = 1 5 . 1 5 5 ~ \mathrm { o r } ~ N _ { a \prime } ( o ) = 1 5 . 1 7 3$ , both obtained from the analyses outlined in H.3 through H.6.
 
-![](images/IEEE 115-2009/a807b667f94f77c59f20667b1c8376abdb7ace35215dd13b34d54c9ce00f1e02.jpg)
+<img src="images/IEEE 115-2009/a807b667f94f77c59f20667b1c8376abdb7ace35215dd13b34d54c9ce00f1e02.jpg" width="760" />
 
-![](images/IEEE 115-2009/d7042ea0a5dd3d4fe632bd88c886986556b6e616910f653a87ebc9edd5cb0464.jpg)  
+<img src="images/IEEE 115-2009/d7042ea0a5dd3d4fe632bd88c886986556b6e616910f653a87ebc9edd5cb0464.jpg" width="760" />  
 Figure H.1—Plots of magnitude and phase angle of direct-axis operational inductance for 588 MVA turbine generator
 
-![](images/IEEE 115-2009/270500339b0191e237a75a68e70c3a4628ff7d466fdada3625f017f228ffefc7.jpg)
+<img src="images/IEEE 115-2009/270500339b0191e237a75a68e70c3a4628ff7d466fdada3625f017f228ffefc7.jpg" width="760" />
 
-![](images/IEEE 115-2009/de1ac9389be895c3c228b7c0d38e3915d9abbe76a4f16d6057fa498e774836e9.jpg)  
+<img src="images/IEEE 115-2009/de1ac9389be895c3c228b7c0d38e3915d9abbe76a4f16d6057fa498e774836e9.jpg" width="760" />  
 Figure H.2—Plots of magnitude and phase angle of armature-to-field transfer function for 588 MVA turbine generator

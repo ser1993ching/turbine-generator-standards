@@ -9,8 +9,6 @@
 
 <!-- 第 1-8 页 -->
 
-# 关于汽轮发电机轴系扭应力设计准则
-
 华北电力设计院 袁季修
 
 摘要 讨论了短路、切除近区故障、重合闸、误并列及次同步谐振等对轴系疲劳损耗的影响。建议根据 CIGRE 工作组的意见及有关制造厂的经验制订新的轴系设计标准。
@@ -187,20 +185,6 @@ T-G 在整个寿命期间由于严重扰动产生的总寿命损耗应在允许�
 (4) 轴系的自然振荡频率应避开系统频率及其倍数，并有一定的裕度。
 
 （5）在特殊情况下，如有必要，还应分析发电机失步运行、三相快速重合闸和次同步谐振等对轴系的影响。
-
-## 参考文献
-
-1 CIGRE WG 11.01 Report. Problems of Torsional Stresses in the Shaft Lines of Turbine Generators Section 3-Recommendations. Electra NO. 143, 1992, 8.
-
-2 R. D. Dunlop, et. al. Torsional Oscillations and Fatique of Steam Turbine-Generator Shafts Caused by System Disturbances and Switching Events. CIGRE 1980 Session, Report 11\~16.
-
-3 CIGRE WG 11.03. Draft Guidelines on some of the Synchronous Generator Abnormal Operation Conditions. CIGRE 1980 Session, Report 11\~13.
-
-4 D. Lambrecht, Evaluation of the Torsional Import of Accumulated Failure Combinations on Turbine Generators Shafts as a Basis of Design Guidelines. CIGRE 1984 Session, Report 11\~16.
-
-5 水电部文件. 大电网与大机组技术政策研讨会纪要. 1989.
-
-6 KWU Technical information. Torsional Stressing of Turbine-Generators Caused by Electrical Disturbances-Scope of Investigation. Design Guidelines. Preventive Measures.
 
 # Design Criterion of Torsional Stress of Turbine-generator Shaft System
 

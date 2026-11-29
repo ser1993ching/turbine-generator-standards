@@ -16,40 +16,6 @@ The requirements in this standard apply to all 50 Hz and 60 Hz, two-pole and fou
 
 The generators covered by this standard are to have rated outputs of 10 MVA and above. Cylindrical-rotor, two-pole and four-pole generators below this rating are generally covered by NEMA MG 1-2003 [B18].<sup>1</sup>
 
-## 2. Normative references
-
-The following referenced documents are indispensable for the application of this document. For dated references, only the edition cited applies. For undated references, the latest edition of the referenced document (including any amendments or corrigenda) applies.
-
-IEEE Std 1™, IEEE Recommended Practice—General Principles for Temperature Limits in the Rating of Electrical Equipment and for the Evaluation of Electrical Insulation.<sup>2,</sup> <sup>3</sup>
-
-IEEE Std 4™, IEEE Standard Techniques for High-Voltage Testing.
-
-IEEE Std 43™, IEEE Recommended Practice for Testing Insulation Resistance of Rotating Machinery.
-
-IEEE Std 67™, IEEE Guide for Operation and Maintenance of Turbine Generators.
-
-IEEE Std 95™, IEEE Recommended Practice for Insulation Testing of AC Electric Machinery (2300 V and above) with High Direct Voltage.
-
-IEEE Std 115™, IEEE Guide: Test Procedures for Synchronous Machines, Part 1—Acceptance and Performance Testing, Part II—Test Procedures and Parameter Determination for Dynamic Analysis.
-
-IEEE Std 275™, IEEE Recommended Practice for Thermal Evaluation of Insulation Systems for Alternating-Current Electric Machinery Employing Form-Wound Preinsulated Stator Coils for Machines Rated 6900 V and below.
-
-IEEE Std 421.1™, IEEE Standard Definitions for Excitation Systems for Synchronous Machines.
-
-IEEE Std 433™, IEEE Recommended Practice for Insulation Testing of Large AC Rotating Machinery with High Voltage at Very Low Frequency.
-
-IEEE Std 434™, IEEE Guide for Functional Evaluation of Insulation Systems for Large High-Voltage Machines.
-
-IEEE Std 522™, IEEE Guide for Testing Turn-to-Turn Insulation on Form-Wound Stator Coils for Alternating-Current Rotating Electrical Machines.
-
-IEEE Std C37.102™, IEEE Guide for AC Generator Protection.
-
-ISO 3746, Acoustics—Determination of Sound Power Levels of Noise Sources Using Sound Pressure-Survey Method Using an Enveloping Measurement Surface over a Reflecting Plane.
-
-ISO 7919-2, Mechanical Vibration of Non-Reciprocating Machines—Measurements on Rotating Shafts and Evaluation Criteria—Part 2: Large Land-Based Steam Turbine Generator Sets.
-
-ISO 7919-4, Mechanical Vibration of Non-Reciprocating Machines—Measurements on Rotating Shafts and Evaluation Criteria—Part 4: Gas Turbine Sets
-
 ## 3. Definitions
 
 For the purposes of this standard, the following terms and definitions apply. The Authoritative Dictionary of IEEE Standard Terms [B10] should be referenced for terms not defined in this clause.
@@ -172,7 +138,7 @@ The rate of increase of generator loading should be limited only by the ability 
 
 Generators shall be thermally capable of continuous operation within the confines of their reactive capability curves over the ranges of ±5% in voltage and ±2% in frequency, as defined by the shaded area of Figure 1, but not necessarily in accordance with the standards of performance established for operation at rated voltage and rated frequency. The same variation in voltage and frequency applies to reduced gas pressure operation of hydrogen-cooled generators and also to base and peak capability curves for ambientfollowing generators.
 
-![](images/IEEE C50.13-2005/27f77346a3541431cb907bd2724e26bad3e69095dba7d0ac316ac1b04d8c890e.jpg)  
+<img src="images/IEEE C50.13-2005/27f77346a3541431cb907bd2724e26bad3e69095dba7d0ac316ac1b04d8c890e.jpg" width="760" />  
 NOTE—Reprinted with permission from the International Electrotechnical Commission. Copyright © 2005 IEC, Geneva, Switzerland. www.iec.ch.  
 Figure 1—Operation over ranges of voltage and frequency
 
@@ -486,7 +452,7 @@ A generator capability is the highest acceptable continuous loading in MVA (appa
 
 When the turbine has both a base load capability and a peaking capability, it is appropriate to specify both base and peak capabilities for the generator. The manufacturer shall supply curves of generator capabilities under site conditions over the specified range of generator primary coolant temperature (see Figure 2). For a machine with OV air cooling, this primary coolant temperature will normally be the same as that of the ambient air surrounding the generator.
 
-![](images/IEEE C50.13-2005/a46f2e5b3be25b0e76c3fa6dcb273ada25569b4bafb7c08e135c85b8f0154fdc.jpg)  
+<img src="images/IEEE C50.13-2005/a46f2e5b3be25b0e76c3fa6dcb273ada25569b4bafb7c08e135c85b8f0154fdc.jpg" width="751" />  
 Figure 2—Typical output power capability curves for ambient-following generator
 
 ## 5.2.1 Base capability
@@ -517,7 +483,7 @@ Rated generator rotor voltage is specified by the manufacturer, based on the rot
 
 Power factor at output rating shall be fixed by agreement. The real and reactive power capabilities across the ranges of base and peak capability, primary coolant temperature, and hydrogen pressure (if applicable) shall be provided by the manufacturer. Figure 3 illustrates a typical reactive power capability diagram. Operation when the generator supplies megavars to the power system is overexcited operation; operation when the generator absorbs megavars from the power system is underexcited operation.
 
-![](images/IEEE C50.13-2005/392b08d596f663dd1fda520523a9e17fd686b455988b8c1debd4cd6c41f5146b.jpg)  
+<img src="images/IEEE C50.13-2005/392b08d596f663dd1fda520523a9e17fd686b455988b8c1debd4cd6c41f5146b.jpg" width="760" />  
 Figure 3—Typical reactive power capability curve at rated cold gas temperature
 
 Rated power factor is the power factor specified for operation at rated megawatt load and rated megavars overexcited. Specifying a lower power factor results in an increased capability to supply megavars to the system but requires a generator with a larger MVA rating. For an air-cooled generator, the power factor at output rating is typically set at 0.90, 0.85, or 0.80 overexcited. For a hydrogen-cooled generator, the power factor at output rating is typically set at 0.90 or 0.85 overexcited. If not specified by the purchaser, the minimum rated power factor shall be 0.90.
@@ -982,48 +948,6 @@ When specified by the purchaser, the direction of rotation of the generator shal
 ## Annex A
 
 ## (informative)
-
-## Bibliography
-
-[B1] Ball, W. C. and Poarch, C. K., “Telephone influence factors (TIF) and its measurement,” AIEE Transactions, vol. 79, pt. I, pp. 659–664, Jan 1961.
-
-[B2] Bartheld, R., “Organizational structure of IEC TC2,” Conference Proceedings of the IEEE Winter Power Meeting, New York, NY, 1999.
-
-[B3] Concordia, C. and Brown, P. G., “Effects of trends in large steam turbine driven generator parameters on power system stability,” IEEE Transactions on Power Apparatus and Systems, vol. PAS-90, no.5, pp. 2211–2218, Sept/Oct 1971.
-
-[B4] Gott, B. E. B., McCown, W. R., Montgomery, L. W., and Michalec, J. R., “Implications of differences between the ANSI C50 series and the IEC 60034 series standards for large cylindrical rotor synchronous machines,” Panel Discussion at the IEEE-PES Summer Meeting, Berlin, Germany, July 1997.
-
-[B5] Gott, B. E. B., McCown, W. R., Montgomery, L. W., and Michalec, J. R., “Progress in revision of IEEE/ANSI C50 series of standards for large steam and combustion turbine generators and harmonization with the IEC 34 series,” International Conference on Electric Machines and Drives, Boston, MA, June 2001.
-
-[B6] Gott, B. E. B., McCown, W. R., Montgomery, L. W., and Michalec, J. R., “Update of revision of ANSI C50 series of standards for large synchronous machinery and harmonization with IEC 34 series,” Conference Proceedings of the IEEE Winter Power Meeting, New York, NY, 1999.
-
-[B7] IEC 60034-1-1996 Rotating Electrical Machines—Part 1: Rating and Performance.
-
-[B8] IEC 60034-3-1988, Rotating Electrical Machines—Part 3: Specific Requirements for Turbine-Type Synchronous Machines.
-
-[B9] IEC 60842-1988, Guide for Application and Operation of Turbine-Type Synchronous Machines Using Hydrogen as a Coolant.
-
-[B10] IEEE 100™, The Authoritative Dictionary of IEEE Standards Terms, Seventh Edition.
-
-[B11] IEEE Std 286™-2000, IEEE Recommended Practice for the Measurement of Power Factor Tip-Up of Electric Machinery Stator Coil Insulation.
-
-[B12] IEEE Std 1043™-1996, IEEE Recommended Practice for Voltage-Endurance Testing of Form-Wound Bars and Coils.
-
-[B13] IEEE Std 1310™-1996, IEEE Recommended Practice for Thermal Cycle Testing of Form-Wound Stator Bars and Coils for Large Generators.
-
-[B14] IEEE Std 1434™-2000, IEEE Guide to Measurement of Partial Discharges in Rotating Machinery.
-
-[B15] IEEE Screening Guide for Planned Steady-State Switching Operations of Minimize Harmful Effects on Steam Turbine Generators, IEEE Working Group on the Effects of Switching on Turbine-Generators, IEEE Transactions on Power Apparatus and Systems, vol. PAS-99, no.4, pp. 1519–1521, July/Aug. 1980.
-
-[B16] Kaminski, C. A. “Panel discussion of issues related to harmonization of standards for electrical machines,” Panel Discussion at the IEEE-PES Winter Meeting, New York, NY, 1999.
-
-[B17] McCown, W. R., Montgomery, L. W., Kaminski, C. A., Gott, B. E. B., and Michalec, J. R., “Working group report on revised IEEE C50.12 and C50.13 standards for large generators,” International Conference on Electric Machines and Drives, Madison, WI, June 2003.
-
-[B18] NEMA MG 1-2003, Motors and Generators.
-
-[B19] Nippes, P. I. and Nilsson, N. E., “International harmonization of standards detailed report,” IEEE Transactions on Energy Conversion, vol. 14, no. 4, pp. 1318–1322, Dec. 1999.
-
-[B20] Woods, E. J., ”Standards harmonization: What next?” Conference Proceedings of the IEEE Winter Power Meeting, New York, NY, 1999.
 
 ## Annex B
 

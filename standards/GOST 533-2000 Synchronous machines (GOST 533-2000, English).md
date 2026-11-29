@@ -21,72 +21,12 @@ The obligatory requirements, applied to turbogenerators, are stipulated in Secti
 
 The additional requirements that reflect the needs of the national economy are italicized.
 
-## 2 Normative references
-
-The following standards are referred to in this Standard:
-
-GOST 2.601-95 Unified system of design documentation. Operational documentation
-
-GOST 2.602-95 Unified system of design documentation. Repair documentation
-
-GOST 12.1.004-91 Occupational safety standards system. Fire safety. General requirements
-
-GOST 12.2.007.0-75 Occupational safety standards system. Electrotechnical products. General safety requirements
-
-GOST 12.2.007.1-75 Occupational safety standards system. Rotating electric machines. Safety requirements
-
-GOST 12.3.019-80 Occupational safety standards system. Electric tests and measurements. General safety requirements
-
-GOST 15.001-88<sup>1)</sup> System of development and applying of products into industry. Products of industrial and technical purpose
-
-GOST 27.002-89 Reliability in engineering. Basic concepts. Terms and definitions
-
-GOST 183-74 Rotating electrical machinery. General specifications
-
-GOST 8865-93 Systems of electric insulation. Estimation of heat-resistance and the classification
-
-GOST 10169-77 Electrical three-phase synchronous machinery. Test methods
-
-GOST 11828-86 Rotating electrical machinery. General test methods
-
-GOST 11929-87 Rotating electrical machinery. General test methods. Noise level determination
-
-GOST 12969-67 Data plates for machines and devices. Technical requirements
-
-GOST 12971-67 Rectangular data plates for machines and devices. Dimensions
-
-GOST 14192-96 Marking of cargoes
-
-GOST 15150-69 Machines, devices and other technical products. Modifications for different climatic zones. Categories, operating, storage and transportation conditions regarding the effect of environment climatic factors
-
-GOST 15543.1-89 Electrotechnical products. General requirements regarding resistance to the effect of environment climatic factors
-
-GOST 16504-81 State system of product testing. Product testing and quality control. Main terms and definitions
-
-GOST 17494-87 Rotating electrical machinery. Classification of protection degrees provided by enclosures of rotating electrical machinery
-
-GOST 17516.1-90 Electrotechnical products. General requirements regarding resistance to the effect of environment mechanical factors
-
-GOST 21130-75 Electrotechnical products. Grounding clips and grounding signs. Design and dimensions
-
-GOST 21558-88 Excitation systems of turbogenerators, hydrogenerators and synchronous condensers. General specifications
-
-GOST 23216-78 Electrotechnical products. Storage, transportation, long-term anticorrosive protection, packing. General requirements and test methods
-
-GOST 25364-97 Stationary steam-turbine units. Vibration norms for drive-shaft bearings and general requirements for measurements
-
-GOST 25941-83 (IEC 34-2-72, IEC 34-2А-74) Rotating electrical machinery. Methods for determination of losses and efficiency
-
-GOST 26772-85 Rotating electrical machinery. Designation of leads and signs of rotation
-
-GOST 27471-87 Rotating electrical machinery. Terms and definitions
-
 ## 3 Definitions
 
 The terms used in this Standard comply with GOST 27.002, GOST 183, GOST 16504 and GOST 27471.
 
 4 General requirements  
-![](images/GOST 533-2000/85a301020aa33ed8b080e78744ccdc05686f33fc7682ed03f18430a7a3c69c8a.jpg)  
+<img src="images/GOST 533-2000/85a301020aa33ed8b080e78744ccdc05686f33fc7682ed03f18430a7a3c69c8a.jpg" width="634" />  
 Figure 1
 
 4.1 Turbogenerators and their excitation systems shall be in compliance with general requirements specified in GOST 183 and GOST 21558 for rotating electrical machinery unless otherwise is indicated in this Standard.
@@ -199,7 +139,7 @@ Boundaries of this diagram are defined by the following restrictions (отн. е
 
 \- the curve A corresponds to operation under
 
-![](images/GOST 533-2000/5a13a2cab6f67fcbcee30038ea11bf00cbd8dd6919a9d9041c17c1765acfc06f.jpg)  
+<img src="images/GOST 533-2000/5a13a2cab6f67fcbcee30038ea11bf00cbd8dd6919a9d9041c17c1765acfc06f.jpg" width="623" />  
 Figure 2
 
 nominal drive current. That is why it is characterized by approximately permanent overtemperature of the stator winding;
@@ -556,7 +496,7 @@ The generator parameters shall be applied taking into account nominal capacity v
 
 7.8 Base capacity of the generator is determined as its long-term total capacity on the leads of the generator at the place of its installation under nominal values of voltage, electric current frequency, capacity coefficient and hydrogen pressure (for machines equipped with hydrogen cooling). The base capacity range corresponds to the temperature range of the final refrigerant. This range is determined for the installation place of the machine (clause 7.4 of this Standard). The temperature and overtemperature values shall not exceed values specified in clause 7.9 of this Standard.
 
-![](images/GOST 533-2000/df0a2e7d74d4a7a4062ef08ceaf13bd128af4460e81083a9de1469562f5d2130.jpg)  
+<img src="images/GOST 533-2000/df0a2e7d74d4a7a4062ef08ceaf13bd128af4460e81083a9de1469562f5d2130.jpg" width="751" />  
 C
 
 1 is the base capacity; 2 is the peak capacity; 3 are the base and the peak capacities determined for machines with core active parts less than 2.5 m long; 4 are the base and peak capacities determined for machines with core active parts of 2.5 m long and more; 5 is the point of nominal capacity; scale A specifies the temperature of cooling air for machines equipped with open cooling systems; scale B specifies the temperature of final refrigerant of machines equipped with closed cooling systems when air (hydrogen) is used as a primary refrigerant

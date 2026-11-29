@@ -42,7 +42,8 @@ BOILERPLATE = [
     "各地新华书店经销", "书号：", "定价：",
 ]
 
-IMG_REF = re.compile(r"!\[[^\]]*\]\((images/[^)]+)\)")
+# 图片引用支持两种写法：Markdown `![]()` 与 HTML `<img src>`（限宽用的是后者）
+IMG_REF = re.compile(r'!\[[^\]]*\]\((images/[^)]+)\)|<img[^>]+src="(images/[^"]+)"')
 
 
 def parse_front_matter(text: str) -> dict[str, str] | None:
@@ -85,8 +86,11 @@ def main(argv: list[str]) -> int:
                     errors.append(f"{name}: YAML 缺字段「{key}」")
 
         # --- 正文规模 ---
-        if len(text) < 3000:
-            warns.append(f"{name}: 正文仅 {len(text)} 字，疑似解析不全")
+        # 只把「标题极少 + 正文极短」当解析失败信号；短标准（6~8 页）本来就短，
+        # 去掉封面/前言/引用之后剩两三千字是正常的。
+        heads = len(re.findall(r"^#{2,3}\s", text, re.M))
+        if heads < 5 and len(text) < 2500:
+            warns.append(f"{name}: 标题仅 {heads} 个且正文 {len(text)} 字，疑似解析不全")
         if text.count("<table") != text.count("</table>"):
             errors.append(f"{name}: 表格标签未闭合 "
                           f"({text.count('<table')} 开 / {text.count('</table>')} 闭)")
@@ -97,7 +101,8 @@ def main(argv: list[str]) -> int:
                 warns.append(f"{name}: 仍有套话「{word}」")
 
         # --- 图片 ---
-        for rel in IMG_REF.findall(text):
+        for md_ref, html_ref in IMG_REF.findall(text):
+            rel = md_ref or html_ref
             total_refs += 1
             p = STD_DIR / rel
             referenced.add(p.resolve())
