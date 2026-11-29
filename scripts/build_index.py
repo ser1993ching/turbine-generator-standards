@@ -39,6 +39,19 @@ def link_for(entry: dict) -> str:
     return quote(f"standards/{md_filename(entry)}")
 
 
+_ANCHOR_STRIP = re.compile(r"[、，：（）()《》〈〉「」【】,.。:;；!！?？'\"`~@#$%^&*+=|\\/<>]")
+
+
+def anchor_for(text: str) -> str:
+    """GitHub 风格的标题锚点：去标点、空格转连字符、小写。
+
+    不这样处理的话，`运行、维护与故障诊断` 生成的链接 `#运行、维护与故障诊断`
+    在 GitHub 上会 404（GitHub 会把 `、` 剥掉）。
+    """
+    s = _ANCHOR_STRIP.sub("", text).strip().lower()
+    return re.sub(r"\s+", "-", s)
+
+
 def parse_front_matter(text: str) -> dict[str, str]:
     if not text.startswith("---"):
         return {}
@@ -62,26 +75,32 @@ def extract_scope(text: str) -> str:
     lines = text.split("\n")
     head_pat = re.compile(
         r"^#{1,4}\s*(?:\d+(?:\.\d+)*)?\s*[、.]?\s*"
-        r"(范围|适用范围|Scope|Application)\s*(?:和定义|及定义|与定义|and definitions)?\s*$",
+        r"(?:主题内容与|主要内容与)?\s*(范围|适用范围|Scope|Application)\s*"
+        r"(?:和定义|及定义|与定义|and definitions)?\s*$",
         re.I,
     )
     candidates = [i + 1 for i, line in enumerate(lines) if head_pat.match(line.strip())]
 
     for start in candidates:
+        # 取最多 3 个非空段落（有些标准的「范围」首段只有「本部分：」四个字）。
+        # 若「1 范围」下直接就是「1.1 总则」等子标题，则继续往本章内找第一段正文，
+        # 一旦遇到不属于第 1 章的标题就停，不会串到其他章。
         buf: list[str] = []
         for line in lines[start:]:
             s = line.strip()
             if not s:
-                if buf:
-                    break
                 continue
-            if s.startswith("#") or s.startswith("<!--"):
+            if s.startswith("#"):
+                if re.match(r"^#{1,4}\s*1(?:\.\d+)*[\s、.]", s) or re.match(r"^#{1,4}\s*1\.\d+", s):
+                    continue
+                break
+            if s.startswith("<!--"):
                 break
             buf.append(s)
-            if len("".join(buf)) > 120:
+            if len("".join(buf)) > 120 or len(buf) >= 3:
                 break
         text_scope = re.sub(r"\s+", " ", "".join(buf)).strip()
-        if len(text_scope) < 8:
+        if len(text_scope) < 4:
             continue
         # 截断到句末，避免半句
         if len(text_scope) > 110:
@@ -156,7 +175,7 @@ def main() -> int:
     for key, name in CATEGORIES.items():
         cnt = sum(1 for r in rows if r["cat"] == key)
         if cnt:
-            A(f"| [{name}](#{name}) | {cnt} |")
+            A(f"| [{name}](#{anchor_for(name)}) | {cnt} |")
     A(f"| **合计** | **{len(rows)}** |")
     A("")
 
