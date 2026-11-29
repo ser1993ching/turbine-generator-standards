@@ -160,6 +160,9 @@ def main() -> int:
       f"{sum(r['tables'] for r in rows)} 张表格 ｜ {sum(r['images'] for r in rows)} 张插图 ｜ "
       f"一份标准一个 `.md` 文件")
     A("")
+    A("> 镜像仓库：[GitHub](https://github.com/ser1993ching/turbine-generator-standards) ｜ "
+      "[Gitee](https://gitee.com/yangwei01/turbine-generator-standards)")
+    A("")
     A("## 怎么用")
     A("")
     A("- **AI 问答 / RAG**：先读本文件定位标准，再把 `standards/` 下对应的 `.md` 整篇喂给模型；"

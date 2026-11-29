@@ -4,6 +4,8 @@
 
 > **收录** 47 项标准 ｜ 约 231.1 万字 ｜ 385 张表格 ｜ 306 张插图 ｜ 一份标准一个 `.md` 文件
 
+> 镜像仓库：[GitHub](https://github.com/ser1993ching/turbine-generator-standards) ｜ [Gitee](https://gitee.com/yangwei01/turbine-generator-standards)
+
 ## 怎么用
 
 - **AI 问答 / RAG**：先读本文件定位标准，再把 `standards/` 下对应的 `.md` 整篇喂给模型；文件开头有 YAML 元数据（标准号、发布/实施日期、代替关系、采用关系），可直接作为检索过滤条件。
