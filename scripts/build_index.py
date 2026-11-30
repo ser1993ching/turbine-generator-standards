@@ -154,7 +154,7 @@ def main() -> int:
     A("面向 AI 问答的汽轮发电机行业标准本地知识库。原始 PDF 经 MinerU 云端 OCR/版面解析"
       "转成 Markdown：**保留全部条款、表格、公式与插图**；剔除封面、版权页、目次、前言、"
       "规范性引用文件、参考文献、起草单位等不承载技术信息的套话。表格经 `pipeline` 模型"
-      "二次校正，公式编号做了修复，插图统一限宽到 760px（规则见 "
+      "二次校正，公式编号做了修复，插图统一限宽到 390px，公式按 GitHub 的渲染规则逐条校正（规则见 "
       "[docs/清洗规则.md](docs/清洗规则.md)）。")
     A("")
     total_chars = sum(r["chars"] for r in rows)
@@ -223,7 +223,7 @@ def main() -> int:
       "工程判定请以正式出版的标准原件为准。")
     A("")
 
-    README.write_text("\n".join(out), encoding="utf-8")
+    README.write_text("\n".join(out), encoding="utf-8", newline="\n")
 
     # ---------------- index.json ----------------
     (PROJECT_DIR / "index.json").write_text(
@@ -240,6 +240,7 @@ def main() -> int:
             "standards": rows,
         }, ensure_ascii=False, indent=2),
         encoding="utf-8",
+        newline="\n",
     )
 
     # ---------------- docs/来源与去重.md ----------------

@@ -33,3 +33,6 @@ desktop.ini
 
 # 表格重解析的中间产物
 _reparse/
+
+# 本地校验用的 node 依赖（katex）
+_tools/

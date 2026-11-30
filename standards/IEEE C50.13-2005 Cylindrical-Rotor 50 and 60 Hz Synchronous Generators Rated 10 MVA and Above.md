@@ -138,7 +138,8 @@ The rate of increase of generator loading should be limited only by the ability 
 
 Generators shall be thermally capable of continuous operation within the confines of their reactive capability curves over the ranges of ±5% in voltage and ±2% in frequency, as defined by the shaded area of Figure 1, but not necessarily in accordance with the standards of performance established for operation at rated voltage and rated frequency. The same variation in voltage and frequency applies to reduced gas pressure operation of hydrogen-cooled generators and also to base and peak capability curves for ambientfollowing generators.
 
-<img src="images/IEEE C50.13-2005/27f77346a3541431cb907bd2724e26bad3e69095dba7d0ac316ac1b04d8c890e.jpg" width="760" />  
+<img src="images/IEEE C50.13-2005/27f77346a3541431cb907bd2724e26bad3e69095dba7d0ac316ac1b04d8c890e.jpg" width="390" />
+
 NOTE—Reprinted with permission from the International Electrotechnical Commission. Copyright © 2005 IEC, Geneva, Switzerland. www.iec.ch.  
 Figure 1—Operation over ranges of voltage and frequency
 
@@ -192,7 +193,7 @@ $$
 
 The values of $I _ { 2 \mathrm { ~ e q } }$ should be compared with the acceptable levels of negative-sequence currents defined in Table 1.
 
-$\mathrm { I f } \stackrel { \left. } { } \mathstrut I _ { 2 } \stackrel { } { \mathrm { e q } } \stackrel { \right. } { } \mathstrut$ is expected to be greater than 25% of the acceptable levels of negative-sequence current, the manufacturer should be made aware of the anticipated harmonic current levels and frequencies so that the manufacturer can determine if this is acceptable and/or assure that due attention is paid to these effects during the design of the machine.
+$\mathrm { I f }  \mathstrut I _ { 2 } \stackrel { } { \mathrm { e q } }  \mathstrut$ is expected to be greater than 25% of the acceptable levels of negative-sequence current, the manufacturer should be made aware of the anticipated harmonic current levels and frequencies so that the manufacturer can determine if this is acceptable and/or assure that due attention is paid to these effects during the design of the machine.
 
 It is the intent of this standard that the values of combined negative phase sequence current and harmonic currents $( I _ { 2 \mathrm { \ e q } } )$ should not exceed the values given in the Table 1 unless other values are agreed upon by the manufacturer and purchaser.
 
@@ -452,7 +453,8 @@ A generator capability is the highest acceptable continuous loading in MVA (appa
 
 When the turbine has both a base load capability and a peaking capability, it is appropriate to specify both base and peak capabilities for the generator. The manufacturer shall supply curves of generator capabilities under site conditions over the specified range of generator primary coolant temperature (see Figure 2). For a machine with OV air cooling, this primary coolant temperature will normally be the same as that of the ambient air surrounding the generator.
 
-<img src="images/IEEE C50.13-2005/a46f2e5b3be25b0e76c3fa6dcb273ada25569b4bafb7c08e135c85b8f0154fdc.jpg" width="751" />  
+<img src="images/IEEE C50.13-2005/a46f2e5b3be25b0e76c3fa6dcb273ada25569b4bafb7c08e135c85b8f0154fdc.jpg" width="390" />
+
 Figure 2—Typical output power capability curves for ambient-following generator
 
 ## 5.2.1 Base capability
@@ -483,7 +485,8 @@ Rated generator rotor voltage is specified by the manufacturer, based on the rot
 
 Power factor at output rating shall be fixed by agreement. The real and reactive power capabilities across the ranges of base and peak capability, primary coolant temperature, and hydrogen pressure (if applicable) shall be provided by the manufacturer. Figure 3 illustrates a typical reactive power capability diagram. Operation when the generator supplies megavars to the power system is overexcited operation; operation when the generator absorbs megavars from the power system is underexcited operation.
 
-<img src="images/IEEE C50.13-2005/392b08d596f663dd1fda520523a9e17fd686b455988b8c1debd4cd6c41f5146b.jpg" width="760" />  
+<img src="images/IEEE C50.13-2005/392b08d596f663dd1fda520523a9e17fd686b455988b8c1debd4cd6c41f5146b.jpg" width="390" />
+
 Figure 3—Typical reactive power capability curve at rated cold gas temperature
 
 Rated power factor is the power factor specified for operation at rated megawatt load and rated megavars overexcited. Specifying a lower power factor results in an increased capability to supply megavars to the system but requires a generator with a larger MVA rating. For an air-cooled generator, the power factor at output rating is typically set at 0.90, 0.85, or 0.80 overexcited. For a hydrogen-cooled generator, the power factor at output rating is typically set at 0.90 or 0.85 overexcited. If not specified by the purchaser, the minimum rated power factor shall be 0.90.

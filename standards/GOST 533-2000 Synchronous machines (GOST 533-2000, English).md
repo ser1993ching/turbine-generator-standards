@@ -26,7 +26,9 @@ The additional requirements that reflect the needs of the national economy are i
 The terms used in this Standard comply with GOST 27.002, GOST 183, GOST 16504 and GOST 27471.
 
 4 General requirements  
-<img src="images/GOST 533-2000/85a301020aa33ed8b080e78744ccdc05686f33fc7682ed03f18430a7a3c69c8a.jpg" width="634" />  
+
+<img src="images/GOST 533-2000/85a301020aa33ed8b080e78744ccdc05686f33fc7682ed03f18430a7a3c69c8a.jpg" width="390" />
+
 Figure 1
 
 4.1 Turbogenerators and their excitation systems shall be in compliance with general requirements specified in GOST 183 and GOST 21558 for rotating electrical machinery unless otherwise is indicated in this Standard.
@@ -139,7 +141,8 @@ Boundaries of this diagram are defined by the following restrictions (отн. е
 
 \- the curve A corresponds to operation under
 
-<img src="images/GOST 533-2000/5a13a2cab6f67fcbcee30038ea11bf00cbd8dd6919a9d9041c17c1765acfc06f.jpg" width="623" />  
+<img src="images/GOST 533-2000/5a13a2cab6f67fcbcee30038ea11bf00cbd8dd6919a9d9041c17c1765acfc06f.jpg" width="390" />
+
 Figure 2
 
 nominal drive current. That is why it is characterized by approximately permanent overtemperature of the stator winding;
@@ -496,7 +499,8 @@ The generator parameters shall be applied taking into account nominal capacity v
 
 7.8 Base capacity of the generator is determined as its long-term total capacity on the leads of the generator at the place of its installation under nominal values of voltage, electric current frequency, capacity coefficient and hydrogen pressure (for machines equipped with hydrogen cooling). The base capacity range corresponds to the temperature range of the final refrigerant. This range is determined for the installation place of the machine (clause 7.4 of this Standard). The temperature and overtemperature values shall not exceed values specified in clause 7.9 of this Standard.
 
-<img src="images/GOST 533-2000/df0a2e7d74d4a7a4062ef08ceaf13bd128af4460e81083a9de1469562f5d2130.jpg" width="751" />  
+<img src="images/GOST 533-2000/df0a2e7d74d4a7a4062ef08ceaf13bd128af4460e81083a9de1469562f5d2130.jpg" width="390" />
+
 C
 
 1 is the base capacity; 2 is the peak capacity; 3 are the base and the peak capacities determined for machines with core active parts less than 2.5 m long; 4 are the base and peak capacities determined for machines with core active parts of 2.5 m long and more; 5 is the point of nominal capacity; scale A specifies the temperature of cooling air for machines equipped with open cooling systems; scale B specifies the temperature of final refrigerant of machines equipped with closed cooling systems when air (hydrogen) is used as a primary refrigerant

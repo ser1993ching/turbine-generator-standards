@@ -1,6 +1,6 @@
 # 汽轮发电机标准库（Markdown 知识库）
 
-面向 AI 问答的汽轮发电机行业标准本地知识库。原始 PDF 经 MinerU 云端 OCR/版面解析转成 Markdown：**保留全部条款、表格、公式与插图**；剔除封面、版权页、目次、前言、规范性引用文件、参考文献、起草单位等不承载技术信息的套话。表格经 `pipeline` 模型二次校正，公式编号做了修复，插图统一限宽到 760px（规则见 [docs/清洗规则.md](docs/清洗规则.md)）。
+面向 AI 问答的汽轮发电机行业标准本地知识库。原始 PDF 经 MinerU 云端 OCR/版面解析转成 Markdown：**保留全部条款、表格、公式与插图**；剔除封面、版权页、目次、前言、规范性引用文件、参考文献、起草单位等不承载技术信息的套话。表格经 `pipeline` 模型二次校正，公式编号做了修复，插图统一限宽到 390px，公式按 GitHub 的渲染规则逐条校正（规则见 [docs/清洗规则.md](docs/清洗规则.md)）。
 
 > **收录** 47 项标准 ｜ 约 223.1 万字 ｜ 383 张表格 ｜ 532 张插图 ｜ 一份标准一个 `.md` 文件
 
@@ -31,13 +31,13 @@
 
 本标准适用于所有的旋转电机，但其他国家标准和IEC标准所规定的电机除外，例如，IEC60349。
 
-<sub>standards/GBT 755-2019 旋转电机 定额和性能.md ｜ 62191 字 ｜ 表格 24 ｜ 插图 12（实施 2020-07-01；IEC 60034-1:2017 IDT；代替 GB/T755—2008）</sub>
+<sub>standards/GBT 755-2019 旋转电机 定额和性能.md ｜ 62292 字 ｜ 表格 24 ｜ 插图 12（实施 2020-07-01；IEC 60034-1:2017 IDT；代替 GB/T755—2008）</sub>
 
 ### [IEC 60034-1-2010 旋转电机 性能与定额](standards/IEC%2060034-1-2010%20%E6%97%8B%E8%BD%AC%E7%94%B5%E6%9C%BA%20%E6%80%A7%E8%83%BD%E4%B8%8E%E5%AE%9A%E9%A2%9D.md)
 
 This part of IEC 60034 is applicable to all rotating electrical machines except those covered by other IEC sta…
 
-<sub>standards/IEC 60034-1-2010 旋转电机 性能与定额.md ｜ 294636 字 ｜ 表格 53 ｜ 插图 30</sub>
+<sub>standards/IEC 60034-1-2010 旋转电机 性能与定额.md ｜ 294629 字 ｜ 表格 53 ｜ 插图 30</sub>
 
 ### [GB/T 997—2008 旋转电机结构型式、安装型式及接线盒位置的分类（IM代码）](standards/GBT%20997-2008%20%E6%97%8B%E8%BD%AC%E7%94%B5%E6%9C%BA%E7%BB%93%E6%9E%84%E5%9E%8B%E5%BC%8F%E3%80%81%E5%AE%89%E8%A3%85%E5%9E%8B%E5%BC%8F%E5%8F%8A%E6%8E%A5%E7%BA%BF%E7%9B%92%E4%BD%8D%E7%BD%AE%E7%9A%84%E5%88%86%E7%B1%BB%EF%BC%88IM%E4%BB%A3%E7%A0%81%EF%BC%89.md)
 
@@ -55,19 +55,19 @@ This part of IEC 60034 is applicable to all rotating electrical machines except 
 
 本标准提出了采用在旋转轴上直接测量的方法来测量和评定机械振动的总则。确定轴振动的目的与以下问题有关：a）振动特性的变化；b）过大的动力载荷；
 
-<sub>standards/GBT 11348.1-1999 旋转机械转轴径向振动的测量和评定 第1部分：总则.md ｜ 16307 字 ｜ 表格 0 ｜ 插图 7（实施 1999-09-01；ISO 7919-1:1996 IDT）</sub>
+<sub>standards/GBT 11348.1-1999 旋转机械转轴径向振动的测量和评定 第1部分：总则.md ｜ 16304 字 ｜ 表格 0 ｜ 插图 7（实施 1999-09-01；ISO 7919-1:1996 IDT）</sub>
 
 ### [GB/T 20160—2006 旋转电机绝缘电阻测试](standards/GBT%2020160-2006%20%E6%97%8B%E8%BD%AC%E7%94%B5%E6%9C%BA%E7%BB%9D%E7%BC%98%E7%94%B5%E9%98%BB%E6%B5%8B%E8%AF%95.md)
 
 本标准规定了额定功率 750 W(1hp) 及以上旋转电机电枢和磁场绕组绝缘电阻的测量方法。
 
-<sub>standards/GBT 20160-2006 旋转电机绝缘电阻测试.md ｜ 17564 字 ｜ 表格 3 ｜ 插图 5（实施 2006-09-01）</sub>
+<sub>standards/GBT 20160-2006 旋转电机绝缘电阻测试.md ｜ 17563 字 ｜ 表格 3 ｜ 插图 5（实施 2006-09-01）</sub>
 
 ### [GB/T 30121—2013 工业铂热电阻及铂感温元件](standards/GBT%2030121-2013%20%E5%B7%A5%E4%B8%9A%E9%93%82%E7%83%AD%E7%94%B5%E9%98%BB%E5%8F%8A%E9%93%82%E6%84%9F%E6%B8%A9%E5%85%83%E4%BB%B6.md)
 
 本标准规定了对工业铂电阻感温元件(以下简称“元件”)和工业铂热电阻(以下简称“铂热电阻”)的要求及其温度-电阻关系。
 
-<sub>standards/GBT 30121-2013 工业铂热电阻及铂感温元件.md ｜ 32814 字 ｜ 表格 5 ｜ 插图 2（实施 2014-06-01；IEC 60751:2008 IDT）</sub>
+<sub>standards/GBT 30121-2013 工业铂热电阻及铂感温元件.md ｜ 32816 字 ｜ 表格 5 ｜ 插图 2（实施 2014-06-01；IEC 60751:2008 IDT）</sub>
 
 ### [Q-TORSION 关于汽轮发电机轴系扭应力设计准则](standards/Q-TORSION%20%E5%85%B3%E4%BA%8E%E6%B1%BD%E8%BD%AE%E5%8F%91%E7%94%B5%E6%9C%BA%E8%BD%B4%E7%B3%BB%E6%89%AD%E5%BA%94%E5%8A%9B%E8%AE%BE%E8%AE%A1%E5%87%86%E5%88%99.md)
 
@@ -80,43 +80,43 @@ This part of IEC 60034 is applicable to all rotating electrical machines except 
 
 本标准规定了隐极同步发电机(或调相机)的总要求、空冷、氢冷或液冷发电机(或调相机)的一般要求、燃气轮发电机和核电用隐极同步发电机的特殊要求，及氢气作为冷却介质的同步发电机(或调相机)注意的事项：包括发电机(或调相机)运行所需的辅助设备、厂房内氢气可能积聚的区域。
 
-<sub>standards/GBT 7064-2017 隐极同步发电机技术要求.md ｜ 43331 字 ｜ 表格 18 ｜ 插图 4（实施 2018-07-01；代替 GB/T 7064—2008）</sub>
+<sub>standards/GBT 7064-2017 隐极同步发电机技术要求.md ｜ 43343 字 ｜ 表格 18 ｜ 插图 4（实施 2018-07-01；代替 GB/T 7064—2008）</sub>
 
 ### [IEC 60034-3-2005 隐极同步发电机技术要求（IEC 60034-3）](standards/IEC%2060034-3-2005%20%E9%9A%90%E6%9E%81%E5%90%8C%E6%AD%A5%E5%8F%91%E7%94%B5%E6%9C%BA%E6%8A%80%E6%9C%AF%E8%A6%81%E6%B1%82%EF%BC%88IEC%2060034-3%EF%BC%89.md)
 
 This part of IEC 60034 applies to three-phase cylindrical rotor synchronous machines, having rated outputs of…
 
-<sub>standards/IEC 60034-3-2005 隐极同步发电机技术要求（IEC 60034-3）.md ｜ 112216 字 ｜ 表格 4 ｜ 插图 9</sub>
+<sub>standards/IEC 60034-3-2005 隐极同步发电机技术要求（IEC 60034-3）.md ｜ 112212 字 ｜ 表格 4 ｜ 插图 9</sub>
 
 ### [IEEE C50.13-2005 Cylindrical-Rotor 50 and 60 Hz Synchronous Generators Rated 10 MVA and Above](standards/IEEE%20C50.13-2005%20Cylindrical-Rotor%2050%20and%2060%20Hz%20Synchronous%20Generators%20Rated%2010%20MVA%20and%20Above.md)
 
 The requirements in this standard apply to all 50 Hz and 60 Hz, two-pole and four-pole, cylindrical-rotor sync…
 
-<sub>standards/IEEE C50.13-2005 Cylindrical-Rotor 50 and 60 Hz Synchronous Generators Rated 10 MVA and Above.md ｜ 130421 字 ｜ 表格 25 ｜ 插图 3</sub>
+<sub>standards/IEEE C50.13-2005 Cylindrical-Rotor 50 and 60 Hz Synchronous Generators Rated 10 MVA and Above.md ｜ 130369 字 ｜ 表格 25 ｜ 插图 3</sub>
 
 ### [IEEE Std 115-2009 Test procedures for synchronous machines](standards/IEEE%20115-2009%20Test%20procedures%20for%20synchronous%20machines.md)
 
 This guide contains instructions for conducting generally applicable and accepted tests to determine the perfo…
 
-<sub>standards/IEEE 115-2009 Test procedures for synchronous machines.md ｜ 510192 字 ｜ 表格 8 ｜ 插图 82</sub>
+<sub>standards/IEEE 115-2009 Test procedures for synchronous machines.md ｜ 510162 字 ｜ 表格 8 ｜ 插图 82</sub>
 
 ### [GOST 533-2000 Synchronous machines (GOST 533-2000, English)](standards/GOST%20533-2000%20Synchronous%20machines%20%28GOST%20533-2000%2C%20English%29.md)
 
 Date of introduction from 01.01.2002This Standard applies to stationary three-phase synchronous generators wit…
 
-<sub>standards/GOST 533-2000 Synchronous machines (GOST 533-2000, English).md ｜ 76967 字 ｜ 表格 3 ｜ 插图 3（代替 GOST 533-85 and GOST 533-93）</sub>
+<sub>standards/GOST 533-2000 Synchronous machines (GOST 533-2000, English).md ｜ 76965 字 ｜ 表格 3 ｜ 插图 3（代替 GOST 533-85 and GOST 533-93）</sub>
 
 ### [GB/T 1029—2005 三相同步电机试验方法](standards/GBT%201029-2005%20%E4%B8%89%E7%9B%B8%E5%90%8C%E6%AD%A5%E7%94%B5%E6%9C%BA%E8%AF%95%E9%AA%8C%E6%96%B9%E6%B3%95.md)
 
 本标准规定了三相同步电机的试验方法。本标准适用于额定功率为 $1 \, kW(kVA)$ 及以上的同步电动机、发电机和同步调相机。不适用于无直流励磁绕组的同步电机，静止变频电源供电的同步电动机试验可参照使用。
 
-<sub>standards/GBT 1029-2005 三相同步电机试验方法.md ｜ 72512 字 ｜ 表格 4 ｜ 插图 33（实施 2006-04-01；IEC 60034-4 IDT；代替 GB/T 1029—1993）</sub>
+<sub>standards/GBT 1029-2005 三相同步电机试验方法.md ｜ 72530 字 ｜ 表格 4 ｜ 插图 33（实施 2006-04-01；IEC 60034-4 IDT；代替 GB/T 1029—1993）</sub>
 
 ### [GB/T 20833—2007 旋转电机定子线棒及绕组局部放电的测量方法及评定导则](standards/GBT%2020833-2007%20%E6%97%8B%E8%BD%AC%E7%94%B5%E6%9C%BA%E5%AE%9A%E5%AD%90%E7%BA%BF%E6%A3%92%E5%8F%8A%E7%BB%95%E7%BB%84%E5%B1%80%E9%83%A8%E6%94%BE%E7%94%B5%E7%9A%84%E6%B5%8B%E9%87%8F%E6%96%B9%E6%B3%95%E5%8F%8A%E8%AF%84%E5%AE%9A%E5%AF%BC%E5%88%99.md)
 
 本标准适用于电压等级 6 kV 及以上槽部有防晕层的线棒或成型线圈的旋转电机，本标准的测量方法也适用于槽部无防晕层的电机，但测试结果会有不同，本标准不涉及此评价。
 
-<sub>standards/GBT 20833-2007 旋转电机定子线棒及绕组局部放电的测量方法及评定导则.md ｜ 33855 字 ｜ 表格 8 ｜ 插图 34（实施 2007-08-01）</sub>
+<sub>standards/GBT 20833-2007 旋转电机定子线棒及绕组局部放电的测量方法及评定导则.md ｜ 33836 字 ｜ 表格 8 ｜ 插图 34（实施 2007-08-01）</sub>
 
 
 ## 励磁系统
@@ -125,7 +125,7 @@ Date of introduction from 01.01.2002This Standard applies to stationary three-ph
 
 本标准规定了大型汽轮发电机交流励磁机励磁系统和自并励静止励磁系统的使用条件、系统性能、部件性能、试验项目和整定原则、技术文件，以及包装、运输和储存等。
 
-<sub>standards/DLT 843-2010 大型汽轮发电机励磁系统技术条件.md ｜ 26509 字 ｜ 表格 6 ｜ 插图 1（实施 2011-05-01；代替 DL/T 843 — 2003）</sub>
+<sub>standards/DLT 843-2010 大型汽轮发电机励磁系统技术条件.md ｜ 26508 字 ｜ 表格 6 ｜ 插图 1（实施 2011-05-01；代替 DL/T 843 — 2003）</sub>
 
 ### [GB/T 7409.3—2007 同步电机励磁系统 大、中型同步发电机励磁系统技术要求](standards/GBT%207409.3-2007%20%E5%90%8C%E6%AD%A5%E7%94%B5%E6%9C%BA%E5%8A%B1%E7%A3%81%E7%B3%BB%E7%BB%9F%20%E5%A4%A7%E3%80%81%E4%B8%AD%E5%9E%8B%E5%90%8C%E6%AD%A5%E5%8F%91%E7%94%B5%E6%9C%BA%E5%8A%B1%E7%A3%81%E7%B3%BB%E7%BB%9F%E6%8A%80%E6%9C%AF%E8%A6%81%E6%B1%82.md)
 
@@ -146,37 +146,37 @@ Date of introduction from 01.01.2002This Standard applies to stationary three-ph
 
 本标准规定了汽轮发电机正常运行、异常运行和事故处理的基本原则。
 
-<sub>standards/DLT 1164-2012 汽轮发电机运行导则.md ｜ 42173 字 ｜ 表格 17 ｜ 插图 2（实施 2012-12-01）</sub>
+<sub>standards/DLT 1164-2012 汽轮发电机运行导则.md ｜ 42180 字 ｜ 表格 17 ｜ 插图 2（实施 2012-12-01）</sub>
 
 ### [DL/T 970—2023 大型汽轮发电机非正常及特殊运行及维护导则](standards/DLT%20970-2023%20%E5%A4%A7%E5%9E%8B%E6%B1%BD%E8%BD%AE%E5%8F%91%E7%94%B5%E6%9C%BA%E9%9D%9E%E6%AD%A3%E5%B8%B8%E5%8F%8A%E7%89%B9%E6%AE%8A%E8%BF%90%E8%A1%8C%E5%8F%8A%E7%BB%B4%E6%8A%A4%E5%AF%BC%E5%88%99.md)
 
 本文件规定了汽轮发电机（含燃气轮发电机）非正常和特殊运行工况的一般要求、限制因素、限制值以及相关的运行、维护要求。本文件适用于 300 MW 及以上容量的汽轮发电机（含燃气轮发电机），其他容量机组参照执行。
 
-<sub>standards/DLT 970-2023 大型汽轮发电机非正常及特殊运行及维护导则.md ｜ 18052 字 ｜ 表格 3 ｜ 插图 2（实施 2024-04-11；代替 DL/T 970—2005）</sub>
+<sub>standards/DLT 970-2023 大型汽轮发电机非正常及特殊运行及维护导则.md ｜ 18050 字 ｜ 表格 3 ｜ 插图 2（实施 2024-04-11；代替 DL/T 970—2005）</sub>
 
 ### [JB/T 10499—2005 透平型发电机非正常运行工况设计和应用导则](standards/JBT%2010499-2005%20%E9%80%8F%E5%B9%B3%E5%9E%8B%E5%8F%91%E7%94%B5%E6%9C%BA%E9%9D%9E%E6%AD%A3%E5%B8%B8%E8%BF%90%E8%A1%8C%E5%B7%A5%E5%86%B5%E8%AE%BE%E8%AE%A1%E5%92%8C%E5%BA%94%E7%94%A8%E5%AF%BC%E5%88%99.md)
 
 本标准规定了透平型发电机在各种非正常运行工况下运行范围及程度的相关要求。
 
-<sub>standards/JBT 10499-2005 透平型发电机非正常运行工况设计和应用导则.md ｜ 4711 字 ｜ 表格 3 ｜ 插图 0（实施 2005-08-01）</sub>
+<sub>standards/JBT 10499-2005 透平型发电机非正常运行工况设计和应用导则.md ｜ 4710 字 ｜ 表格 3 ｜ 插图 0（实施 2005-08-01）</sub>
 
 ### [DL/T 1525 — 2016 隐极同步发电机转子匝间短路故障诊断导则](standards/DLT%201525-2016%20%E9%9A%90%E6%9E%81%E5%90%8C%E6%AD%A5%E5%8F%91%E7%94%B5%E6%9C%BA%E8%BD%AC%E5%AD%90%E5%8C%9D%E9%97%B4%E7%9F%AD%E8%B7%AF%E6%95%85%E9%9A%9C%E8%AF%8A%E6%96%AD%E5%AF%BC%E5%88%99.md)
 
 本标准规定了交接、检修及运行中，隐极同步发电机转子匝间短路故障的检测条件、检测方法及判断原则。本标准适用于隐极同步发电机。
 
-<sub>standards/DLT 1525-2016 隐极同步发电机转子匝间短路故障诊断导则.md ｜ 10285 字 ｜ 表格 4 ｜ 插图 8（实施 2016-06-01）</sub>
+<sub>standards/DLT 1525-2016 隐极同步发电机转子匝间短路故障诊断导则.md ｜ 10280 字 ｜ 表格 4 ｜ 插图 8（实施 2016-06-01）</sub>
 
 ### [JB/T 8446—2013 隐极式同步发电机转子匝间短路测定方法](standards/JBT%208446-2013%20%E9%9A%90%E6%9E%81%E5%BC%8F%E5%90%8C%E6%AD%A5%E5%8F%91%E7%94%B5%E6%9C%BA%E8%BD%AC%E5%AD%90%E5%8C%9D%E9%97%B4%E7%9F%AD%E8%B7%AF%E6%B5%8B%E5%AE%9A%E6%96%B9%E6%B3%95.md)
 
 本标准规定了隐极式同步发电机转子匝间短路的测量方法及限定值。本标准适用于隐极式同步发电机转子匝间短路的测量。
 
-<sub>standards/JBT 8446-2013 隐极式同步发电机转子匝间短路测定方法.md ｜ 9318 字 ｜ 表格 2 ｜ 插图 12（实施 2014-07-01；代替 JB/T 8446—2005）</sub>
+<sub>standards/JBT 8446-2013 隐极式同步发电机转子匝间短路测定方法.md ｜ 9311 字 ｜ 表格 2 ｜ 插图 12（实施 2014-07-01；代替 JB/T 8446—2005）</sub>
 
 ### [JB/T 8445-1996 三相同步发电机负序电流承受能力 试验方法](standards/JBT%208445-1996%20%E4%B8%89%E7%9B%B8%E5%90%8C%E6%AD%A5%E5%8F%91%E7%94%B5%E6%9C%BA%E8%B4%9F%E5%BA%8F%E7%94%B5%E6%B5%81%E6%89%BF%E5%8F%97%E8%83%BD%E5%8A%9B%20%E8%AF%95%E9%AA%8C%E6%96%B9%E6%B3%95.md)
 
 本标准规定了三相同步发电机暂态和稳态负序电流承受能力的试验方法。本标准适用于三相同步发电机，不适用于永磁发电机。
 
-<sub>standards/JBT 8445-1996 三相同步发电机负序电流承受能力 试验方法.md ｜ 10602 字 ｜ 表格 1 ｜ 插图 9（实施 1997-01-01）</sub>
+<sub>standards/JBT 8445-1996 三相同步发电机负序电流承受能力 试验方法.md ｜ 10590 字 ｜ 表格 1 ｜ 插图 9（实施 1997-01-01）</sub>
 
 ### [JB/T 8439—2008 使用于高海拔地区的高压交流电机防电晕技术要求](standards/JBT%208439-2008%20%E4%BD%BF%E7%94%A8%E4%BA%8E%E9%AB%98%E6%B5%B7%E6%8B%94%E5%9C%B0%E5%8C%BA%E7%9A%84%E9%AB%98%E5%8E%8B%E4%BA%A4%E6%B5%81%E7%94%B5%E6%9C%BA%E9%98%B2%E7%94%B5%E6%99%95%E6%8A%80%E6%9C%AF%E8%A6%81%E6%B1%82.md)
 
@@ -191,13 +191,13 @@ Date of introduction from 01.01.2002This Standard applies to stationary three-ph
 
 GB/T 6075 的本部分规定了在整机的非旋转或非往复部件上测量评价机器振动的通用条件及方法。
 
-<sub>standards/GBT 6075.1-2012 机械振动 在非旋转部件上测量评价机器的振动 第1部分：总则.md ｜ 14262 字 ｜ 表格 1 ｜ 插图 6（实施 2013-03-01；ISO 10816-1:1995 IDT；代替 GB/T 6075.1—1999）</sub>
+<sub>standards/GBT 6075.1-2012 机械振动 在非旋转部件上测量评价机器的振动 第1部分：总则.md ｜ 14257 字 ｜ 表格 1 ｜ 插图 6（实施 2013-03-01；ISO 10816-1:1995 IDT；代替 GB/T 6075.1—1999）</sub>
 
 ### [GB/T 6075.2—2012 机械振动 在非旋转部件上测量和评价机器的振动 第2部分](standards/GBT%206075.2-2012%20%E6%9C%BA%E6%A2%B0%E6%8C%AF%E5%8A%A8%20%E5%9C%A8%E9%9D%9E%E6%97%8B%E8%BD%AC%E9%83%A8%E4%BB%B6%E4%B8%8A%E6%B5%8B%E9%87%8F%E5%92%8C%E8%AF%84%E4%BB%B7%E6%9C%BA%E5%99%A8%E7%9A%84%E6%8C%AF%E5%8A%A8%20%E7%AC%AC2%E9%83%A8%E5%88%86.md)
 
 GB/T 6075 的本部分规定了机器现场振动烈度的评价,适用于所有主轴承箱体或轴承座在轴的径向(即横向)和推力轴承的轴向测量的宽带振动。
 
-<sub>standards/GBT 6075.2-2012 机械振动 在非旋转部件上测量和评价机器的振动 第2部分.md ｜ 12092 字 ｜ 表格 1 ｜ 插图 4（实施 2013-03-01；ISO 10816-2:2009 IDT；代替 GB/T 6075.2—2007）</sub>
+<sub>standards/GBT 6075.2-2012 机械振动 在非旋转部件上测量和评价机器的振动 第2部分.md ｜ 12090 字 ｜ 表格 1 ｜ 插图 4（实施 2013-03-01；ISO 10816-2:2009 IDT；代替 GB/T 6075.2—2007）</sub>
 
 ### [GB/T 10069.1—2006 旋转电机噪声测定方法及限值 第1部分：旋转电机噪声测定方法](standards/GBT%2010069.1-2006%20%E6%97%8B%E8%BD%AC%E7%94%B5%E6%9C%BA%E5%99%AA%E5%A3%B0%E6%B5%8B%E5%AE%9A%E6%96%B9%E6%B3%95%E5%8F%8A%E9%99%90%E5%80%BC%20%E7%AC%AC1%E9%83%A8%E5%88%86%EF%BC%9A%E6%97%8B%E8%BD%AC%E7%94%B5%E6%9C%BA%E5%99%AA%E5%A3%B0%E6%B5%8B%E5%AE%9A%E6%96%B9%E6%B3%95.md)
 
@@ -215,19 +215,19 @@ GB/T 6075 的本部分规定了机器现场振动烈度的评价,适用于所有
 
 本标准规定了隐极同步发电机定子绕组端部动态特性和振动测量的方法及评定准则。
 
-<sub>standards/GBT 20140-2016 隐极同步发电机定子绕组端部动态特性和振动测量方法及评定.md ｜ 8021 字 ｜ 表格 2 ｜ 插图 4（实施 2016-09-01；代替 GB/T 20140—2006）</sub>
+<sub>standards/GBT 20140-2016 隐极同步发电机定子绕组端部动态特性和振动测量方法及评定.md ｜ 8018 字 ｜ 表格 2 ｜ 插图 4（实施 2016-09-01；代替 GB/T 20140—2006）</sub>
 
 ### [GB/T 7441—2008 汽轮机及被驱动机械发出的空间噪声的测量](standards/GBT%207441-2008%20%E6%B1%BD%E8%BD%AE%E6%9C%BA%E5%8F%8A%E8%A2%AB%E9%A9%B1%E5%8A%A8%E6%9C%BA%E6%A2%B0%E5%8F%91%E5%87%BA%E7%9A%84%E7%A9%BA%E9%97%B4%E5%99%AA%E5%A3%B0%E7%9A%84%E6%B5%8B%E9%87%8F.md)
 
 1.1.1 本标准适用于由汽轮机和被驱动机械的组合体(以下称为汽轮机组)发出的空间噪声的测量。
 
-<sub>standards/GBT 7441-2008 汽轮机及被驱动机械发出的空间噪声的测量.md ｜ 10237 字 ｜ 表格 2 ｜ 插图 5（实施 2009-04-01；IEC 61063:1991 IDT；代替 GB/T 7441—1987）</sub>
+<sub>standards/GBT 7441-2008 汽轮机及被驱动机械发出的空间噪声的测量.md ｜ 10233 字 ｜ 表格 2 ｜ 插图 5（实施 2009-04-01；IEC 61063:1991 IDT；代替 GB/T 7441—1987）</sub>
 
 ### [JB/T 10392—2013 透平型发电机定子机座、铁心动态特性和振动试验方法及评定](standards/JBT%2010392-2013%20%E9%80%8F%E5%B9%B3%E5%9E%8B%E5%8F%91%E7%94%B5%E6%9C%BA%E5%AE%9A%E5%AD%90%E6%9C%BA%E5%BA%A7%E3%80%81%E9%93%81%E5%BF%83%E5%8A%A8%E6%80%81%E7%89%B9%E6%80%A7%E5%92%8C%E6%8C%AF%E5%8A%A8%E8%AF%95%E9%AA%8C%E6%96%B9%E6%B3%95%E5%8F%8A%E8%AF%84%E5%AE%9A.md)
 
 本标准规定了透平型发电机定子机座、铁心的动态特性和振动试验方法及评定准则。
 
-<sub>standards/JBT 10392-2013 透平型发电机定子机座、铁心动态特性和振动试验方法及评定.md ｜ 5897 字 ｜ 表格 3 ｜ 插图 5（实施 2014-07-01；代替 JB/T 10392—2002）</sub>
+<sub>standards/JBT 10392-2013 透平型发电机定子机座、铁心动态特性和振动试验方法及评定.md ｜ 5893 字 ｜ 表格 3 ｜ 插图 5（实施 2014-07-01；代替 JB/T 10392—2002）</sub>
 
 
 ## 材料与关键部件
@@ -254,7 +254,7 @@ GB/T 5584 的本部分规定了电工铜扁线的型号、规格、技术要求�
 
 本标准规定了铜基钎料的分类和型号、化学成分、技术条件、检验、包装、标志、质量证明书等要求。本标准适用于硬钎焊使用的铜基钎料。
 
-<sub>standards/GBT 6418-2008 铜基钎料.md ｜ 16074 字 ｜ 表格 9 ｜ 插图 1（实施 2009-01-01；代替 GB/T6418—1993）</sub>
+<sub>standards/GBT 6418-2008 铜基钎料.md ｜ 16073 字 ｜ 表格 9 ｜ 插图 1（实施 2009-01-01；代替 GB/T6418—1993）</sub>
 
 ### [JB/T 1268—2014 汽轮发电机Mn18Cr5系无磁性护环锻件 技术条件](standards/JBT%201268-2014%20%E6%B1%BD%E8%BD%AE%E5%8F%91%E7%94%B5%E6%9C%BAMn18Cr5%E7%B3%BB%E6%97%A0%E7%A3%81%E6%80%A7%E6%8A%A4%E7%8E%AF%E9%94%BB%E4%BB%B6%20%E6%8A%80%E6%9C%AF%E6%9D%A1%E4%BB%B6.md)
 
@@ -272,7 +272,7 @@ GB/T 5584 的本部分规定了电工铜扁线的型号、规格、技术要求�
 
 本标准规定了汽轮发电机 1Mn18Cr18N 无磁性护环锻件的订货要求、制造工艺、技术要求、检验规则和试验方法、质量证明书及标志等。本标准适用于汽轮发电机 1Mn18Cr18N 无磁性护环锻件的订货、生产制造和检验。
 
-<sub>standards/JBT 7030-2014 汽轮发电机Mn18Cr18N无磁性护环锻件 技术条件.md ｜ 6988 字 ｜ 表格 3 ｜ 插图 1（实施 2014-11-01；代替 JB/T 1268—2002）</sub>
+<sub>standards/JBT 7030-2014 汽轮发电机Mn18Cr18N无磁性护环锻件 技术条件.md ｜ 6987 字 ｜ 表格 3 ｜ 插图 1（实施 2014-11-01；代替 JB/T 1268—2002）</sub>
 
 ### [JB/T 7026—2004 50MW以下汽轮发电机转子锻件技术条件](standards/JBT%207026-2004%2050MW%E4%BB%A5%E4%B8%8B%E6%B1%BD%E8%BD%AE%E5%8F%91%E7%94%B5%E6%9C%BA%E8%BD%AC%E5%AD%90%E9%94%BB%E4%BB%B6%E6%8A%80%E6%9C%AF%E6%9D%A1%E4%BB%B6.md)
 
@@ -290,19 +290,19 @@ GB/T 5584 的本部分规定了电工铜扁线的型号、规格、技术要求�
 
 本标准规定了 50 MW～200 MW 汽轮发电机无中心孔转子用经真空处理的合金钢锻件的订货要求、制造工艺、技术要求、检验规则和试验方法、验收和质量证明书及标志和包装等。
 
-<sub>standards/JBT 8706-2014 50MW～200MW汽轮发电机无中心孔转子锻件技术条件.md ｜ 11925 字 ｜ 表格 4 ｜ 插图 1（实施 2014-11-01；代替 JB/T 8706—1998）</sub>
+<sub>standards/JBT 8706-2014 50MW～200MW汽轮发电机无中心孔转子锻件技术条件.md ｜ 11937 字 ｜ 表格 4 ｜ 插图 1（实施 2014-11-01；代替 JB/T 8706—1998）</sub>
 
 ### [JB/T 4272-1994 汽轮机锡基合金轴瓦技术条件](standards/JBT%204272-1994%20%E6%B1%BD%E8%BD%AE%E6%9C%BA%E9%94%A1%E5%9F%BA%E5%90%88%E9%87%91%E8%BD%B4%E7%93%A6%E6%8A%80%E6%9C%AF%E6%9D%A1%E4%BB%B6.md)
 
 本标准规定了汽轮机锡基合金轴瓦的技术要求、操作人员的考核、测试、检验规则、验收和交货要求。本标准适用于汽轮机轴瓦和油封环上锡基轴承合金铸造质量的评定。
 
-<sub>standards/JBT 4272-1994 汽轮机锡基合金轴瓦技术条件.md ｜ 13131 字 ｜ 表格 5 ｜ 插图 18（实施 1995-06-01；代替 JB 4272-1986）</sub>
+<sub>standards/JBT 4272-1994 汽轮机锡基合金轴瓦技术条件.md ｜ 13123 字 ｜ 表格 5 ｜ 插图 18（实施 1995-06-01；代替 JB 4272-1986）</sub>
 
 ### [JB/T 6229—2005 透平发电机转子气体内冷通风道检验方法及限值](standards/JBT%206229-2005%20%E9%80%8F%E5%B9%B3%E5%8F%91%E7%94%B5%E6%9C%BA%E8%BD%AC%E5%AD%90%E6%B0%94%E4%BD%93%E5%86%85%E5%86%B7%E9%80%9A%E9%A3%8E%E9%81%93%E6%A3%80%E9%AA%8C%E6%96%B9%E6%B3%95%E5%8F%8A%E9%99%90%E5%80%BC.md)
 
 本标准规定了透平发电机转子在通风道外加一定风压的情况下,气体内冷通风道的检验方法及通风道内应达到的等效风速限值。
 
-<sub>standards/JBT 6229-2005 透平发电机转子气体内冷通风道检验方法及限值.md ｜ 18013 字 ｜ 表格 4 ｜ 插图 2（实施 2005-11-01；代替 JB/T 6229—1992）</sub>
+<sub>standards/JBT 6229-2005 透平发电机转子气体内冷通风道检验方法及限值.md ｜ 18012 字 ｜ 表格 4 ｜ 插图 2（实施 2005-11-01；代替 JB/T 6229—1992）</sub>
 
 
 ## 监造、水汽与反事故措施
@@ -321,7 +321,7 @@ GB/T 5584 的本部分规定了电工铜扁线的型号、规格、技术要求�
 
 ### [NEA 二十五项反措-2023 防止电力生产事故的二十五项重点要求（2023版）](standards/NEA%20%E4%BA%8C%E5%8D%81%E4%BA%94%E9%A1%B9%E5%8F%8D%E6%8E%AA-2023%20%E9%98%B2%E6%AD%A2%E7%94%B5%E5%8A%9B%E7%94%9F%E4%BA%A7%E4%BA%8B%E6%95%85%E7%9A%84%E4%BA%8C%E5%8D%81%E4%BA%94%E9%A1%B9%E9%87%8D%E7%82%B9%E8%A6%81%E6%B1%82%EF%BC%882023%E7%89%88%EF%BC%89.md)
 
-<sub>standards/NEA 二十五项反措-2023 防止电力生产事故的二十五项重点要求（2023版）.md ｜ 213410 字 ｜ 表格 7 ｜ 插图 0</sub>
+<sub>standards/NEA 二十五项反措-2023 防止电力生产事故的二十五项重点要求（2023版）.md ｜ 213411 字 ｜ 表格 7 ｜ 插图 0</sub>
 
 
 ---

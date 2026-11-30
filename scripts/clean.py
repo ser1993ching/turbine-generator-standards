@@ -142,6 +142,8 @@ def _is_toc_entry(s: str) -> bool:
 
 # 尾部套话块：IEC 标准末尾的读者问卷/邮资回函（中/英/法）。
 # 这类块一旦出现，后面不会再有条款，所以直接截断到文末。
+DISPLAY_BLOCK = re.compile(r"(?<!\\)\$\$([\s\S]+?)(?<!\\)\$\$")  # 块级公式
+
 TAIL_CUT = [
     re.compile(r"(?i)^the IEC would like to offer you the best quality standards possible"),
     re.compile(r"(?i)^la CEI ambitionne de vous offrir les meilleures normes possibles"),
@@ -217,6 +219,206 @@ def fix_math_tags(text: str, audit: list[str]) -> tuple[str, int]:
     if n:
         audit.append(f"[公式] 修复残缺 \\tag 编号 {n} 处")
     return out, n
+
+
+# 所有公式（块级 + 行内），用于逐个体检/修复公式体
+MATH_SPAN = re.compile(
+    r"(?<!\\)\$\$[\s\S]+?(?<!\\)\$\$|(?<!\\)\$(?!\$)(?:\\.|[^$\\\n])*?(?<!\\)\$(?!\$)"
+)
+
+
+def fix_math_tokens(text: str, audit: list[str]) -> tuple[str, int]:
+    """修 MinerU 在公式体内部留下的「不合法 LaTeX」。
+
+    这几种写法 KaTeX / MathJax 会直接报错，公式位置变成红字错误：
+      - 公式里又套了一层 `\\(` `\\)` 定界符（跟外层 `$` 重复）；
+      - `\\stackrel{\\left.}{}` / `\\stackrel{\\right.}{}` —— `\\left.` 没有配对的
+        `\\right.`，属于 OCR 残留，视觉上本来就不显示任何东西；
+      - `\\text{...}` 里出现 `^` `_`（文本模式不认，`_` 改成 `\\_`、`^` 直接去掉）；
+      - 花括号/`\\left`/`\\right` 不配对（只补够或删多，不动内容）。
+    """
+    n = 0
+
+    def unescaped_count(body: str, ch: str) -> int:
+        """数不被反斜杠转义的括号：`\\{` 是字面大括号，不参与配对计算。"""
+        return sum(1 for i, c in enumerate(body) if c == ch and (i == 0 or body[i - 1] != "\\"))
+
+    def fix_text_args(body: str) -> str:
+        """`\\text{...}` 是文本模式，里面的 `^` `_` 不合法；花括号可能嵌套，手工配对。"""
+        nonlocal n
+        out = []
+        i = 0
+        while True:
+            j = body.find("\\text", i)
+            if j < 0:
+                out.append(body[i:])
+                break
+            k = j + 5
+            while k < len(body) and body[k] in " \t":
+                k += 1
+            if k >= len(body) or body[k] != "{":
+                out.append(body[i:k])
+                i = k
+                continue
+            depth = 0
+            end = k
+            while end < len(body):
+                if body[end] == "{" and (end == 0 or body[end - 1] != "\\"):
+                    depth += 1
+                elif body[end] == "}" and (end == 0 or body[end - 1] != "\\"):
+                    depth -= 1
+                    if depth == 0:
+                        break
+                end += 1
+            inner = body[k + 1:end]
+            fixed = inner.replace("^", "").replace("_", "\\_")
+            if fixed != inner:
+                n += 1
+            out.append(body[i:k + 1])
+            out.append(fixed)
+            out.append("}")
+            i = end + 1
+        return "".join(out)
+
+    def balance(body: str) -> str:
+        nonlocal n
+        out = body
+        left, right = "\\left", "\\right"
+        if len(re.findall(r"\\left(?![a-zA-Z])", out)) != len(re.findall(r"\\right(?![a-zA-Z])", out)):
+            out = out.replace(left + ".", "").replace(right + ".", "")
+            n += 1
+        opens, closes = unescaped_count(out, "{"), unescaped_count(out, "}")
+        if opens != closes:
+            n += 1
+            if closes > opens:                      # 删掉多余的 }
+                for _ in range(closes - opens):
+                    i = out.rfind("}")
+                    out = out[:i] + out[i + 1:]
+            else:                                   # 补上缺少的 }
+                out = out + "}" * (opens - closes)
+        return out
+
+    def repair(m: re.Match) -> str:
+        nonlocal n
+        span = m.group(0)
+        block = span.startswith("$$")
+        body = span[2:-2] if block else span[1:-1]
+        new = body
+        if "\\(" in new or "\\)" in new:
+            new = new.replace("\\(", "").replace("\\)", "")
+            n += 1
+        for cmd in ("left", "right"):
+            new = re.sub(r"\\stackrel\s*\{\s*\\" + cmd + r"\.\s*\}\s*\{\s*\}", "", new)
+        new = fix_text_args(new)
+        new = balance(new)
+        if new == body:
+            return span
+        return ("$$" + new + "$$") if block else ("$" + new + "$")
+
+    out = MATH_SPAN.sub(repair, text)
+    if n:
+        audit.append(f"[公式] 修复公式体内的不合法 LaTeX {n} 处")
+    return out, n
+
+
+def fix_math_spacing(text: str, audit: list[str]) -> tuple[str, int]:
+    """让行内公式满足 GitHub / Gitee 的渲染前置条件。
+
+    实测（GitHub 官方 /markdown 接口，见 docs/清洗规则.md）：
+      ✗ `甲：$x$`  `甲，$x$`  `甲（$x$）`  —— 定界符紧贴中文或中文标点，整段被当普通文本
+      ✓ `甲： $x$`  `甲 $x$`                —— 开定界符前必须是空白、行首或单元格起点
+      ✗ `$x$5`  `$x$mm`                    —— 闭定界符后紧跟数字/字母，同样不渲染
+      ✓ `$x$，`  `$x$%`  `<td>$x$</td>`     —— 后接标点或位于单元格首，正常渲染
+
+    PDF 转出来的公式几乎都是「中文+标点+公式」紧贴，因此只在必要时补空格：
+    开定界符前一个字符既非空白也非 `>` 时补一个空格；闭定界符后紧跟数字或
+    ASCII 字母时补一个空格；定界符内侧的多余空白去掉。数学内容一个字符不动。
+    """
+    n = 0
+    display = re.compile(r"(?<!\\)\$\$[\s\S]+?(?<!\\)\$\$")
+    inline = re.compile(r"(?<!\\)\$(?!\$)((?:\\.|[^$\\\n])*?)(?<!\\)\$(?!\$)")
+
+    def wrap(chunk: str) -> str:
+        nonlocal n
+        out: list[str] = []
+        pos = 0
+        for m in inline.finditer(chunk):
+            body = m.group(1)
+            if not body.strip():
+                continue
+            head = chunk[pos:m.start()]
+            fixed = body.strip()
+            # 行内公式里的 `_` 会被 Markdown 当成强调标记：像 `\mathrm{T}_{1}` 这种
+            # 「`_` 两侧都是标点」的下划线同时满足开启/闭合条件，同一段落里出现两处
+            # 就会配成 `<em>`，整段公式失效（实测见 docs/清洗规则.md）。
+            # 写成 HTML 实体 `&#95;` 后，GitHub 先解码再交给 MathJax，渲染结果不变。
+            if "_" in fixed:
+                shielded = re.sub(r"(?<=[^\w\s])_(?=[^\w\s])", "&#95;", fixed)
+                if shielded != fixed:
+                    n += 1
+                    fixed = shielded
+            prev = head[-1:] or ""
+            lead = " " if prev and not prev.isspace() and prev != ">" else ""
+            after = chunk[m.end():m.end() + 1]
+            tail = " " if after and after.isascii() and after.isalnum() else ""
+            if lead or tail or fixed != body:
+                n += 1
+            out.append(head)
+            out.append(f"{lead}${fixed}${tail}")
+            pos = m.end()
+        out.append(chunk[pos:])
+        return "".join(out)
+
+    # 块级公式不参与（自成一段，本身即可渲染），按块级公式切成若干段分别处理
+    pieces: list[str] = []
+    last = 0
+    for m in display.finditer(text):
+        pieces.append(wrap(text[last:m.start()]))
+        pieces.append(m.group(0))
+        last = m.end()
+    pieces.append(wrap(text[last:]))
+    result = "".join(pieces)
+    if n:
+        audit.append(f"[公式] 修正定界符与中文紧贴（GitHub 不渲染）{n} 处")
+    return result, n
+
+
+def fix_math_blocks(text: str, audit: list[str]) -> tuple[str, int]:
+    """修两类「整块不渲染」的公式（实测见 docs/清洗规则.md）：
+
+    1. 行内 `$...$` 里出现 `\\begin{array}` 等环境 —— GitHub 压根不把行内公式里的
+       环境当公式，直接当普通文本输出；改成块级 `$$...$$` 才能渲染。
+    2. `$$...$$` 块的首行以 `- `（负号+空格）开头时，会被当成无序列表，整块解散；
+       在行首插一个空组 `{}`（TeX 里不产生任何字符）就能避开。
+    """
+    n = 0
+
+    def fix_body(body: str) -> str:
+        nonlocal n
+        lines = body.split("\n")
+        for i, ln in enumerate(lines):
+            if re.match(r"^\s*(?:[-+*]|\d+[.)])\s+\S", ln):
+                lines[i] = re.sub(r"^(\s*)", r"\1{}", ln)
+                n += 1
+        return "\n".join(lines)
+
+    def block_repl(m: re.Match) -> str:
+        return f"$${fix_body(m.group(1))}$$"
+
+    text = DISPLAY_BLOCK.sub(block_repl, text)
+
+    def inline_repl(m: re.Match) -> str:
+        nonlocal n
+        body = m.group(1).strip()
+        if "\\begin{" not in body:
+            return m.group(0)
+        n += 1
+        return f"\n\n$$\n{fix_body(body)}\n$$\n\n"
+
+    text = re.sub(r"(?<!\\)\$(?!\$)((?:\\.|[^$\\\n])*?)(?<!\\)\$(?!\$)", inline_repl, text)
+    if n:
+        audit.append(f"[公式] 行内环境公式改块级 / 块级行首列表标记转义 {n} 处")
+    return text, n
 
 
 def drop_sections(lines: list[str], audit: list[str]) -> list[str]:
@@ -540,8 +742,20 @@ def clean_document(entry: dict, text: str) -> tuple[str, dict, list[str]]:
     if n_broken:
         audit.append(f"[图片] 修复缺失方括号的图片引用 {n_broken} 处")
 
-    # 6.6) 修复残缺的 	ag 公式编号（`	ag{......(1}` → `	ag{1}`）
+    # 6.55) 表格补丁先应用：补丁是按「原表 HTML 的 sha1」定位的，一旦后面的公式修复
+    #       改了表格里的字符，sha1 对不上就白改了（坏表里的转义标签会落在公式里）。
+    joined, _ = apply_table_fixes(entry["id"], joined, audit)
+
     joined, _ = fix_math_tags(joined, audit)
+
+    # 6.7) 行内环境公式（\\begin{array} 等）改块级；块级行首列表标记转义
+    joined, _ = fix_math_blocks(joined, audit)
+
+    # 6.75) 修公式体内不合法的 LaTeX（嵌套定界符、残缺 env、括号不配对）
+    joined, _ = fix_math_tokens(joined, audit)
+
+    # 6.8) 行内公式定界符与中文紧贴时 GitHub/Gitee 不渲染，补空白
+    joined, _ = fix_math_spacing(joined, audit)
 
     # 7) 收敛空行
     joined = re.sub(r"\n{3,}", "\n\n", joined).strip() + "\n"
@@ -577,7 +791,7 @@ def clean_document(entry: dict, text: str) -> tuple[str, dict, list[str]]:
     return "\n".join(lines_out), meta, audit
 
 
-IMG_MAX_WIDTH = 760   # 正文图片显示宽度上限（px）；原图更窄则保持原始宽度
+IMG_MAX_WIDTH = 390   # 正文图片显示宽度上限（px）；原图更窄则保持原始宽度
 
 # 两种图片写法都要处理：Markdown `![alt](images/x.jpg)` 与表格里的 `<img src="images/x.jpg"/>`
 MD_IMG = re.compile(r"!\[([^\]]*)\]\((images/[^)]+)\)")
@@ -629,6 +843,31 @@ def rewrite_images(text: str, img_id: str, img_index: dict | None = None) -> tup
     return text, n
 
 
+# 独占一行的图片（MinerU 的插图都是这种）
+IMG_LINE = re.compile(r"^\s*(<img\b[^>]*/>)\s*$")
+
+
+def normalize_image_lines(text: str) -> str:
+    """让「独占一行的图片」前后各有一个空行。
+
+    GitHub 遇到「整行只有一个图片」时会把它包成独立段落，紧接着的行就落在
+    段落外面（HTML 裸露区），那里的 `$...$` 不会被当成公式 —— 图片后面的图注、
+    符号说明里的公式就渲染不出来。加一个空行后这些文字回到正常段落，公式恢复。
+    """
+    out: list[str] = []
+    for line in text.split("\n"):
+        m = IMG_LINE.match(line)
+        if m:
+            if out and out[-1].strip():
+                out.append("")
+            out.append(m.group(1))
+            continue
+        if out and IMG_LINE.match(out[-1]) and line.strip():
+            out.append("")
+        out.append(line)
+    return "\n".join(out)
+
+
 TABLE_FIX_JSON = PROJECT_DIR / "scripts" / "table_fixes.json"
 
 
@@ -652,7 +891,9 @@ def apply_table_fixes(doc_id: str, text: str, audit: list[str]) -> tuple[str, in
             return m.group(0)
         n += 1
         audit.append(f"[表格] 替换损坏表（{f.get('why', '')}，表{f.get('num') or '?'}）")
-        return f["new"]
+        # 补丁表是 clean_document 之后才注入的，公式定界符规则要再跑一次
+        fixed, _ = fix_math_spacing(f["new"], [])
+        return fixed
 
     return re.sub(r"<table.*?</table>", repl, text, flags=re.S), n
 
@@ -693,14 +934,12 @@ def main(argv: list[str]) -> int:
                     img_index.setdefault(f.name, f)
         cleaned, n_img = rewrite_images(cleaned, e["id"], img_index)
         audit.append(f"[图片] 改写引用 {n_img} 处 → images/{e['id']}/（限宽 {IMG_MAX_WIDTH}px）")
-        # 表格：应用人工/重解析校订过的补丁表
-        cleaned, n_tbl_fixed = apply_table_fixes(e["id"], cleaned, audit)
-        if n_tbl_fixed:
-            audit.append(f"[表格] 共替换 {n_tbl_fixed} 张损坏表")
+        # 独占一行的图片前后补空行，否则图注里的公式在 GitHub 上不会被解析
+        cleaned = normalize_image_lines(cleaned)
 
         out_md = OUT_DIR / f"{e['id']} {e['title']}.md".replace("/", "-")
         if not args.dry_run:
-            out_md.write_text(cleaned, encoding="utf-8")
+            out_md.write_text(cleaned, encoding="utf-8", newline="\n")
             # 图片：只复制 md 里真正引用到的（MinerU 会把页面装饰/裁图也抽出来，
             # 未引用的图会在仓库里白占几十 MB）；并展平到 images/<id>/。
             wanted = {Path(p).name for p in re.findall(r"images/[^)\"]+", cleaned)}
@@ -717,7 +956,7 @@ def main(argv: list[str]) -> int:
             audit.append(f"[图片] 复制引用到的图片 {copied}/{len(wanted)} 张（其余未引用的丢弃）")
             REPORT_DIR.mkdir(parents=True, exist_ok=True)
             (REPORT_DIR / f"{e['id'].replace('/', '-')}.log").write_text(
-                "\n".join(audit) + "\n", encoding="utf-8")
+                "\n".join(audit) + "\n", encoding="utf-8", newline="\n")
 
         # 完整性体检：正文章节数、表格数、图片数
         heads = len(re.findall(r"^#{2,3}\s", cleaned, re.M))
